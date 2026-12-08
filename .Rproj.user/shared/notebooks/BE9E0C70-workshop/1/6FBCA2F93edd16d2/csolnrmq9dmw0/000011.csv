@@ -1,0 +1,5 @@
+"0","plos_file <-  file.path(""example_2"", ""study_2.xml"")"
+"0",""
+"0","plos_link <- ""https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359858&type=manuscript"""
+"0",""
+"0","download.file(plos_link, plos_file, mode = ""wb"", quiet = TRUE)"

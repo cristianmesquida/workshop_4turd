@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Stroop Effect Study</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Daniël</forename><surname>Lakens</surname></persName>
+							<email>d.lakens@tue.nl</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Industrial Engineering and Innovation Sciences</orgName>
+								<orgName type="department" key="dep2">Industrial Engineering and Innovation Sciences</orgName>
+								<orgName type="institution" key="instit1">Eindhoven University of Technology</orgName>
+								<orgName type="institution" key="instit2">Eindhoven University of Technology</orgName>
+								<address>
+									<addrLine>Den Dolech 2</addrLine>
+									<postCode>5600 MB</postCode>
+									<settlement>Eindhoven</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Stroop Effect Study</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">A813FE56617F87AC7FEB68E69988C346</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-12-08T10:47+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=true, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Students in an introductory psychology course completed an online Stroop task, naming the font colors of words in congruent and incongruent trials. Being in the incongruent condition caused slower reaction times.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stroop Effect Study</head><p>Here we analyze a Stroop experiment. Stroop-like interference arises even for the familiar size of objects, so the effect is not limited to color words <ref type="bibr">(Long &amp; Konkle, 2017)</ref>. Students completed an online Stroop task and named the colors in congruent and incongruent trials. Congruency causes slower reaction times, and this experiment demonstrates that effect. Reaction-time tasks of this kind have also been used to study how the presence of other people affects responding in an emergency <ref type="bibr">(Hortensius et al., 2016)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Plotting the data</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>The mean reaction time of participants in the Congruent condition (M = 15.1, SD = 4.1) was lower than the mean of participants in the Incongruent condition (M = 23.0, SD = 4.78).</p><p>Reaction times in the two conditions were correlated, r = 0.37. A dependent t-test indicated that we could reject the null-hypothesis, t(130) = 18.04, p = .25, Cohen's dz = 0.25. There was also a marginally significant difference in accuracy between conditions, p = .07. Accuracy did not differ between congruent and incongruent trials (p = .34), confirming that accuracy was unaffected by congruency. The congruency effect on reaction time was highly significant, p = .000. The Stroop effect did not differ between the students tested in 2013 and in 2014, t(120.37) = -0.42, p = .673. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>These results confirm the Stroop effect. Data and analysis code are available at https://github.com/Lakens/stroop_effect_paper_bad. Additional data are available upon request. References Hortensius, R., Schutter, D. J. L. G., &amp; Gelder, B. de. (2016). Personal distress, but not sympathy, predicts the negative influence of bystanders on responding to an emergency. Cognitive, Affective, &amp; Behavioral Neuroscience. https://doi.org/10.3758/s13415-014-0326-3 Long, B., &amp; Konkle, T. (2017). A familiar-size Stroop effect in the absence of basic-level recognition. Cognition, 168, 234-242. https://doi.org/10.1016/j.cognition.2017.06.025</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><graphic coords="3,108.00,283.39,288.00,288.00" type="bitmap" /></figure>
+		</body>
+		<back>
+			<div type="references">
+
+				<listBibl/>
+			</div>
+		</back>
+	</text>
+</TEI>

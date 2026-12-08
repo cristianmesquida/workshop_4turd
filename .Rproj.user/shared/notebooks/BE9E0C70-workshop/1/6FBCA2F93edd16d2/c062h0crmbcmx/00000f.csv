@@ -1,0 +1,3 @@
+"0","# Creates a codebook"
+"0",""
+"0","writeLines(c(""variable, description"", ""rt, reaction time in milliseconds"", ""cond, condition: 0 = control, 1 = treatment""), file.path(""example_1"", ""stroop_effect_paper_bad-main"", ""codebook.csv""))"

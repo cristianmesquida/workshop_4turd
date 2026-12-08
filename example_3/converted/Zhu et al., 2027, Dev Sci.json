@@ -1,0 +1,4136 @@
+{
+  "paper_id": "input",
+  "schema_version": "12.0",
+  "source": {
+    "file_name": "input.xml",
+    "sha256": "b117eba2e66cc65c340a8dfa5f5b0cd2412770b64aaa138a1bad604a0291af53",
+    "input_format": "tei"
+  },
+  "metadata": {
+    "title": "Developmental changes in children's production of line drawings in global contexts: Evidence from Kisumu, Kenya In Press at Developmental Science",
+    "abstract": "Preregistration, materials, deidentified data, and analysis scripts for both experiments are publicly available at https://osf.io/wbmze.",
+    "keywords": ["drawing", "visual production", "tracing", "global contexts"],
+    "doi": null,
+    "pmid": null,
+    "pmcid": null,
+    "arxiv": null,
+    "language": null,
+    "paper_type": null,
+    "oecd_l1": null,
+    "oecd_l2": null,
+    "journal": null,
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "issn": null,
+    "publisher": null,
+    "published": null,
+    "published_date": null,
+    "license": null,
+    "license_url": null,
+    "license_spdx": null,
+    "funding_statement": null,
+    "coi_statement": null,
+    "ethics_statement": null,
+    "data_availability": null
+  },
+  "author": [
+    {
+      "author_id": 1,
+      "given": "Rebecca",
+      "family": "Zhu",
+      "suffix": null,
+      "literal": null,
+      "email": null,
+      "corresponding": false,
+      "orcid": null,
+      "role": [],
+      "credit_roles": []
+    },
+    {
+      "author_id": 2,
+      "given": "Tabitha",
+      "family": "Kilonzo",
+      "suffix": null,
+      "literal": null,
+      "email": null,
+      "corresponding": false,
+      "orcid": null,
+      "role": [],
+      "credit_roles": []
+    },
+    {
+      "author_id": 3,
+      "given": "Zachary",
+      "family": "Watson",
+      "suffix": null,
+      "literal": null,
+      "email": "zdwatson@stanford.edu",
+      "corresponding": false,
+      "orcid": null,
+      "role": [],
+      "credit_roles": []
+    }
+  ],
+  "affiliation": [
+    {
+      "affiliation_id": 1,
+      "text": "Joab Ochieng Arieda",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [1, 2]
+    },
+    {
+      "affiliation_id": 2,
+      "text": "Tarun Sepuri",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [3]
+    },
+    {
+      "affiliation_id": 3,
+      "text": "Bria Long",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [3]
+    },
+    {
+      "affiliation_id": 4,
+      "text": "Michael C. Frank",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [3]
+    },
+    {
+      "affiliation_id": 5,
+      "text": "Department of Psychology\n\t\t\t\t\t\t\t\tStanford University",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [3]
+    },
+    {
+      "affiliation_id": 6,
+      "text": "Safe Water and AIDS Project 3 -International Education\n\t\t\t\t\t\t\t\tRTI International Nairobi",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [3]
+    },
+    {
+      "affiliation_id": 7,
+      "text": "Department of Psychology\n\t\t\t\t\t\t\t\tUC San Diego",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [3]
+    },
+    {
+      "affiliation_id": 8,
+      "text": "Stanford University\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t450 Jane Stanford Way\n\t\t\t\t\t\t\t\t\t94305\n\t\t\t\t\t\t\t\t\tStanford\n\t\t\t\t\t\t\t\t\tCA\n\t\t\t\t\t\t\t\t\tU",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [3]
+    }
+  ],
+  "funding": [],
+  "text": [
+    {
+      "text": "Preregistration, materials, deidentified data, and analysis scripts for both experiments are publicly available at https://osf.io/wbmze.",
+      "text_id": 1,
+      "paragraph_id": 1,
+      "section_id": 1,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Humans possess many powerful and flexible tools for communication, such as language, gesture, and graphical representation.",
+      "text_id": 2,
+      "paragraph_id": 2,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Drawing is a particularly important kind of communicative tool (Fan, Bainbridge, Chamberlain, & Wammes, 2023), given its early emergence in both ontogeny (Karmiloff-Smith, 1990; Sitton & Light, 1992) and phylogeny (Hoffmann et al., 2018).",
+      "text_id": 3,
+      "paragraph_id": 2,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In some cultures, at least, children draw from almost as soon as they can hold a crayon or marker.",
+      "text_id": 4,
+      "paragraph_id": 3,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Though early drawings are often rudimentary (Callaghan, 1999), some researchers have suggested that these early drawings can reflect meaningful features (e.g., shape, location, movement, animacy, size) even during young children's \"scribbling stage\" (Long et al., 2024; Matthews, 1984; 1998).",
+      "text_id": 5,
+      "paragraph_id": 3,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Children's drawings become substantially more recognizable with age continuously across two to ten years (Callaghan, 1999; Long, Fan, Huey, Chai, & Frank, 2024; Matthews, 1984).",
+      "text_id": 6,
+      "paragraph_id": 3,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The features of children's drawings tend to change across age: younger children (e.g., 5-and 6-year-olds) draw what they have seen over time (e.g., a prototypical cup), whereas older children (e.g., 7-to 9-year-olds) draw what they see at a particular time (e.g., a specific cup placed in front of them at the time of drawing) (Barrett & Light, 1976; Bremner & Moore, 1984; Freeman & Janikoun, 1972).",
+      "text_id": 7,
+      "paragraph_id": 3,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, pragmatic factors are important for drawing production: adults are sensitive to communicative contexts when producing drawings (Hawkins et al., 2023; Huey et al., 2023), and by approximately five or six years of age, children are also sensitive to communicative contexts when producing drawings (Light & McEwen, 1987; CHILDREN'S PRODUCTION OF LINE DRAWINGS Sitton & Light, 1992).",
+      "text_id": 8,
+      "paragraph_id": 3,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, while children across many contexts produce drawings from an early age, multiple aspects of their drawings -such as drawing recognizability and the features of their drawings -improve or change with age.",
+      "text_id": 9,
+      "paragraph_id": 3,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Cross-culturally, US and Chinese children show similar developmental trajectories in their drawing production, specifically regarding the recognizability of their drawings (Long, Wang, Christie, Frank, & Fan, 2023).",
+      "text_id": 10,
+      "paragraph_id": 4,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Though children in Beijing, China produced somewhat more recognizable drawings than children in San Jose, U.S.A., both groups showed age-related improvements in motor development (i.e., measured through a tracing task) and the recognizability of their drawings.",
+      "text_id": 11,
+      "paragraph_id": 4,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Notably, improvements in drawing production in both of these samples appeared to be driven by factors beyond simple motor development, perhaps due to changes in their internal representations of category information.",
+      "text_id": 12,
+      "paragraph_id": 4,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To date, quantitative evidence on drawing development comes from cultures in which visual media are ubiquitous and access to drawing materials is plentiful for children.",
+      "text_id": 13,
+      "paragraph_id": 5,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Less is known about the development of children's drawing production in early environments in which pictures, drawings, and other kinds of visual media are relatively less frequent.",
+      "text_id": 14,
+      "paragraph_id": 5,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "While children growing up in high-income, urban contexts possess regular experience seeing and producing visual media, children in some low-income global contexts have relatively less access to visual media (Zhu, Kilonzo, Zhu, Fan, & Frank, 2026).",
+      "text_id": 15,
+      "paragraph_id": 5,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Indeed, some previous research suggests that children's early visual environments may influence their performance on picture-based tasks (Walker, Walker, & Ganea, 2013; Zhu, Kilonzo, Engelmann, & Gopnik, 2025).",
+      "text_id": 16,
+      "paragraph_id": 5,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "How do children's early visual environments influence their drawing production trajectories?",
+      "text_id": 17,
+      "paragraph_id": 6,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "One possibility is that children's drawing production trajectories strongly depend on their visual media experiences (i.e., experiences viewing visual media, such as picture books, televisions, tablets), drawing experiences (i.e., experiences creating drawings), or both.",
+      "text_id": 18,
+      "paragraph_id": 6,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In early environments with relatively frequent access to visual media and drawing opportunities (e.g., San Jose, U.S.A.; Beijing, China), children may show age-related improvements in drawing production because their early play activities often involve visual representations (e.g., drawing, reading picture books, watching television).",
+      "text_id": 19,
+      "paragraph_id": 6,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In contrast, in early environments with relatively infrequent access to drawing opportunities (e.g., Kisumu, Kenya, our focus here), children may not show the same age-related improvements in drawing production because their early play activities (e.g., running, soccer) often involve both less visual media and drawing opportunities.",
+      "text_id": 20,
+      "paragraph_id": 6,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "On this account, while basic motoric development might lead to some age-related improvements, they would be expected to be relatively minimal after controlling for these factors.",
+      "text_id": 21,
+      "paragraph_id": 7,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "However, another possibility is that children's drawing production trajectories do not depend, or only weakly depend, on their visual media experiences and drawing opportunities.",
+      "text_id": 22,
+      "paragraph_id": 7,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Children may develop an increasingly mature capacity to draw with little, if any, visual media experience or drawing experience; rather, age-related improvements in drawing production may be related to children's increasing conceptual knowledge and visual recognition abilities (Bova et al., 2007).",
+      "text_id": 23,
+      "paragraph_id": 7,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To explore whether early visual environments influence children's drawing production trajectories, we work with children growing up in Kisumu, Kenya, an environment with relatively less visual media compared to urban and suburban Western convenience sample environments.",
+      "text_id": 24,
+      "paragraph_id": 8,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Kisumu is the third largest city in Kenya, and a small metro region containing a population of approximately one million individuals.",
+      "text_id": 25,
+      "paragraph_id": 9,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The majority of Kisumu households are classified as low or middle socioeconomic status, with substantial variation in income levels and access to basic CHILDREN'S PRODUCTION OF LINE DRAWINGS household assets (Were et al., 2022).",
+      "text_id": 26,
+      "paragraph_id": 9,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Kisumu children possess substantial amounts of variation in their early experiences with visual media (Zhu, Pitchik, et al., 2025; Zhu, Kilonzo, et al., 2026), and low-to-middle-income Kisumu children's early environments typically involve less visual media (i.e., drawing materials, picture books) than high-income American children's early environments (Zhu, Martinez-Krams, Arieda, Kilonzo, Fan, & Frank, 2026).",
+      "text_id": 27,
+      "paragraph_id": 9,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "For example, in previous research, caregivers of low-to-middle-income Kisumu children reported an average of approximately three picture books, ten drawing materials (i.e., pens, pencils, crayons, markers), three posters, and six toys in their homes, whereas caregivers of high-income San Francisco Bay Area children reported an average of approximately 111 picture books, 56 drawing materials, 19 posters, and 104 toys in their homes (Zhu, Martinez-Krams, et al., 2026).",
+      "text_id": 28,
+      "paragraph_id": 9,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "While visual media experiences vary, the vast majority of Kisumu children do receive some amount of drawing experience through their formal schooling experiences.",
+      "text_id": 29,
+      "paragraph_id": 10,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Kisumu children typically begin preschool between 3-4 years of age, though in Kenya, there can be some variation in age at the start of formal schooling.",
+      "text_id": 30,
+      "paragraph_id": 10,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "For example, previous research involving children just in their first month of formal schooling (i.e., pre-primary 1) in Mombasa County, Kenya, lists an age range from 2-7 years (Zhu, Kilonzo, et al., 2025).",
+      "text_id": 31,
+      "paragraph_id": 10,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "One co-author (JOA), who is both a member of the Kisumu community and the parent of young children growing up in Kisumu, noted that Kisumu daycares and preschools emphasize the importance of drawing as part of the curriculum, and typically require parents to provide basic drawing materials as part of the child's enrollment requirements.",
+      "text_id": 32,
+      "paragraph_id": 10,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, Kenya's education system has recently encouraged increased parental involvement in early learning activities, prompting more parents to participate in and supervise drawing activities of their preschool-and elementary-aged children.",
+      "text_id": 33,
+      "paragraph_id": 10,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Kisumu children begin drawing in their first year of preschool (i.e., pre-primary 1) in an unstructured manner, for example by drawing or scribbling anything, or coloring.",
+      "text_id": 34,
+      "paragraph_id": 11,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "During their second year of preschool (i.e., pre-primary 2), Kisumu children are introduced to more specific tasks, such as tracing, connecting dots, or drawing specific animals or shapes.",
+      "text_id": 35,
+      "paragraph_id": 11,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Despite these factors, there is still substantial variation in children's early drawing experiences, particularly at the household level.",
+      "text_id": 36,
+      "paragraph_id": 12,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In resource-constrained households, in which families may have limited financial access to store-bought drawing materials, children often draw using sticks in soil.",
+      "text_id": 37,
+      "paragraph_id": 12,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In contrast, Kisumu families with greater economic means often provide children with writing and drawing tools (i.e., pencils, pens, crayons, paper).",
+      "text_id": 38,
+      "paragraph_id": 12,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "If left unsupervised, children might also draw on household walls and floors.",
+      "text_id": 39,
+      "paragraph_id": 12,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, Kisumu children have substantial variation in access to, and experience with, drawing materials in their homes.",
+      "text_id": 40,
+      "paragraph_id": 12,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The present study seeks to leverage this within-context variation to conduct individual differences analyses, asking whether children's individual drawing experiences might influence their drawing production.",
+      "text_id": 41,
+      "paragraph_id": 12,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "By investigating variation within a single context rather than across contexts, we avoid potential confounders such as linguistic or pragmatic differences that are likely to vary across countries (Bohn, Fong, Pope-Caldwell, Stengelin, & Haun, 2024; Draper et al., 2022).",
+      "text_id": 42,
+      "paragraph_id": 12,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, in the present research we ask: at a group level, does drawing recognizability increase with age in Kisumu, a context with relatively less visual media compared to urban and suburban Western convenience sample contexts, independent of developmental improvements in motor control?",
+      "text_id": 43,
+      "paragraph_id": 13,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, at an individual level, does drawing recognizability increase with children's drawing experiences, independent of developmental improvements in motor control?",
+      "text_id": 44,
+      "paragraph_id": 13,
+      "section_id": 3,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Children completed a one-on-one drawing session under the supervision of a local experimenter in their native language, Swahili.",
+      "text_id": 45,
+      "paragraph_id": 14,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "On each trial, children were provided with a 8.5x11 sheet of paper, and drew on the paper using a blue Crayola marker.",
+      "text_id": 46,
+      "paragraph_id": 14,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "On the tracing trials, the shape to be traced was printed in light gray on the paper.",
+      "text_id": 47,
+      "paragraph_id": 14,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "On the drawing trials, the paper was blank.",
+      "text_id": 48,
+      "paragraph_id": 14,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The experimenter first demonstrated the task to the child by tracing a vertical line on a sheet of paper.",
+      "text_id": 49,
+      "paragraph_id": 16,
+      "section_id": 6,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "After watching the experimenter demonstration, children completed five tracing trials in a fixed order of increasing difficulty (i.e., horizontal line, triangle, circle, circular shape, angular shape; see Fig 1), thus providing a baseline measure of visuomotor control.",
+      "text_id": 50,
+      "paragraph_id": 16,
+      "section_id": 6,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "After the tracing trials, children were asked to draw 12 object categories in a random order (\"airplane\" / \"ndege ya kubeba watu\", \"bicycle\" / \"baiskeli\", \"bird\" / \"ndege mnyama\", \"car\"/ \"gari\", \"cat\" / \"paka\", \"chair\" / \"kiti\", \"cup\" / \"kikombe\", \"hat\" / \"kofia\", \"house\"/ \"nyumba\", \"rabbit\" / \"sungura\", \"tree\" / \"mti\", \"watch\" / \"saa\"; see Fig 2).",
+      "text_id": 51,
+      "paragraph_id": 17,
+      "section_id": 7,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "These categories were adapted from previous experiments on children's drawing conducted in the U.S. and China (Long et al., 2023), and verified as generally appropriate for Kisumu children by local researchers.",
+      "text_id": 52,
+      "paragraph_id": 17,
+      "section_id": 7,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In order to investigate how individual children's experiences and home environments might relate to their drawing abilities, each child's caregiver completed a brief questionnaire through a 15-minute in-person interview with a local researcher.",
+      "text_id": 53,
+      "paragraph_id": 18,
+      "section_id": 8,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Caregivers provided additional information regarding children's experiences with drawing (e.g., \"In the past month, how often did your child draw using pens, pencils, crayons, or markers?\") as well as other caregiver and home environment variables such as frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education.",
+      "text_id": 54,
+      "paragraph_id": 18,
+      "section_id": 8,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "These questions were adapted from a previous caregiver questionnaire used in Kisumu and Mombasa (Zhu, Pitchik, et al., 2025; Zhu, Kilonzo, Engelmann, et al., 2025), as well as a standardized demographic reporting tool meant for use across cultures (Singh et al., 2024).",
+      "text_id": 55,
+      "paragraph_id": 18,
+      "section_id": 8,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Since income level is a sensitive topic in this community, we measure socioeconomic status through maternal education levels, a methodological choice that is consistent with both previous research in Kenyan contexts (Zhu, Kilonzo, et al., 2025; Zhu, Pitchik et al., 2025) and broader recommendations for measuring socioeconomic status (Antonoplis, 2023).",
+      "text_id": 56,
+      "paragraph_id": 18,
+      "section_id": 8,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "See Appendix A for home environment questionnaire items, and the OSF repository for the full list of questionnaire items. individual child. individual child.",
+      "text_id": 57,
+      "paragraph_id": 18,
+      "section_id": 8,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We measured children's tracing accuracy by gathering ratings of their tracings via an online experiment in which adults provided empirical judgments.",
+      "text_id": 58,
+      "paragraph_id": 19,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Adult participants based in the U.S.",
+      "text_id": 59,
+      "paragraph_id": 19,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "were recruited via Prolific for a 10-minute experiment, compensated at $12/hour, and asked to rate the accuracy of a subset of tracings.",
+      "text_id": 60,
+      "paragraph_id": 20,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Each participant saw two tracings from each of the six one-year age bins and five tracing types, thus leading each participant to view 60 tracings in total.",
+      "text_id": 61,
+      "paragraph_id": 20,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Participants were shown these tracings in a random sequence and asked to rate the quality of each tracing.",
+      "text_id": 62,
+      "paragraph_id": 21,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Participants selected a single response from a 5-point Likert scale (1 = very bad,2 = bad,3 = neither good nor bad,4 = good,5 = very good).",
+      "text_id": 63,
+      "paragraph_id": 21,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "A catch trial (i.e., a triangle shape to be traced, with blue marker scribbles inside the triangle) was included to verify that participants CHILDREN'S PRODUCTION OF LINE DRAWINGS could accurately identify an unambiguously bad tracing (i.e., by rating the bad tracing as either bad or very bad).",
+      "text_id": 64,
+      "paragraph_id": 21,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The sample size was not preregistered.",
+      "text_id": 65,
+      "paragraph_id": 22,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We collected data from 124 participants in order to ensure that each tracing was rated at least 10 times.",
+      "text_id": 66,
+      "paragraph_id": 22,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Additionally, 13 participants were excluded for missing the catch trial.",
+      "text_id": 67,
+      "paragraph_id": 22,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "For each child, we averaged each tracing type's ratings, generating five tracing averages per child.",
+      "text_id": 68,
+      "paragraph_id": 23,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We then averaged these averages to create a single tracing score for each child.",
+      "text_id": 69,
+      "paragraph_id": 23,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Since some tracings might be easier than other tracings (i.e., it may be easier to trace a straight line than a complicated curved shape), this ensured that each tracing was given the same weight in the final score.",
+      "text_id": 70,
+      "paragraph_id": 23,
+      "section_id": 9,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Following previous studies exploring children's drawing recognizability (Long et al., 2023), we measured the recognizability of each drawing via an online, 12-AFC categorization experiment.",
+      "text_id": 71,
+      "paragraph_id": 24,
+      "section_id": 10,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "A new group of adult participants (i.e., independent from the tracing accuracy experiment) based in the U.S. were recruited via Prolific for a 10-minute experiment, compensated at $12/hour, and asked to identify the category depicted in a subset of drawings.",
+      "text_id": 72,
+      "paragraph_id": 25,
+      "section_id": 10,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Each participant saw one drawing from each of the six one-year age bins and twelve categories, thus leading each participant to view 72 drawings in total.",
+      "text_id": 73,
+      "paragraph_id": 25,
+      "section_id": 10,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Participants were shown these drawings in a random sequence and asked, \"What category does this drawing belong to?\".",
+      "text_id": 74,
+      "paragraph_id": 25,
+      "section_id": 10,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Participants selected a single response from the set of 12 categories.",
+      "text_id": 75,
+      "paragraph_id": 25,
+      "section_id": 10,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "A catch trial (i.e., a clearly identifiable drawing of a plane) was included to verify that participants could accurately recognize an unambiguous drawing (i.e., by selecting the \"plane\" response category).",
+      "text_id": 76,
+      "paragraph_id": 25,
+      "section_id": 10,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Although we initially preregistered collecting data from 144 participants, we ultimately collected data from 228 participants in order to ensure that each drawing was rated at least 10 times. 3 additional participants were excluded for answering incorrectly on the catch trial.",
+      "text_id": 77,
+      "paragraph_id": 26,
+      "section_id": 11,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "It is possible that Kisumu children's drawings may be more recognizable to adults living in a similar environment (i.e., Kenya) rather than adults living in a markedly different environment (i.e., the U.S.).",
+      "text_id": 78,
+      "paragraph_id": 27,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, we also ran the same drawing recognizability experiment with Kenyan adults.",
+      "text_id": 79,
+      "paragraph_id": 27,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "A new group of adult participants based in Kenya were recruited via BeSample for a 10minute experiment, compensated at $5/hour.",
+      "text_id": 80,
+      "paragraph_id": 27,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The Kenyan adult drawing recognizability experiment was identical to the U.S. adult drawing recognizability experiment (e.g., each participant saw one drawing from each of the six one-year age bins and twelve categories, participated in English, and completed one attention check).",
+      "text_id": 81,
+      "paragraph_id": 27,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Although we initially preregistered collecting data from 144 participants, we ultimately collected data from 253 participants in order to ensure that each drawing was rated at least 10 times.",
+      "text_id": 82,
+      "paragraph_id": 28,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In addition to the 253 participants reported here, 80 additional participants were excluded for answering incorrectly on the catch trial.",
+      "text_id": 83,
+      "paragraph_id": 28,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "While it is unclear why a notable proportion of Kenyan adults failed the attention check, we speculate that it was due in part to participants' poor Internet connections.",
+      "text_id": 84,
+      "paragraph_id": 28,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Six Kenyan adult participants emailed to let us know that the pictures in the survey were not loading, whereas no U.S. adult participants contacted us about this error.",
+      "text_id": 85,
+      "paragraph_id": 28,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, Kenyan adult participants did not contact us with any other kinds of concerns or errors.",
+      "text_id": 86,
+      "paragraph_id": 29,
+      "section_id": 12,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Our first research question concerned developmental differences in drawing recognizability.",
+      "text_id": 87,
+      "paragraph_id": 31,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We fit a preregistered generalized linear mixed-effects model to U.S. adult recognizability scores (correctly or incorrectly identified), including a fixed effect for child age, a random slope for the effect of age on each object category, and a random intercept for each child.",
+      "text_id": 88,
+      "paragraph_id": 31,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Drawing recognizability increased with age (𝛽 \" = 0.75, 95% CI [0.60,0.90], 𝑧 = 9.55, 𝑝 < .001).",
+      "text_id": 89,
+      "paragraph_id": 32,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We next ran an analysis controlling for children's tracing abilities.",
+      "text_id": 90,
+      "paragraph_id": 33,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "An exploratory mixedeffects model was fit to drawing recognizability scores (correctly or incorrectly identified), including fixed effects for child age and tracing abilities, a random slope for the effect of age on each object category, and a random intercept for each child.",
+      "text_id": 91,
+      "paragraph_id": 33,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "This model showed main effects of age (𝛽 \" = 0.37, 95% CI [0.19,0.55], 𝑧 = 3.98, 𝑝 < .001) and tracing ability (𝛽 \" = 1.00, 95% CI [0.70,1.30], 𝑧 = 6.53, 𝑝 < .001) on drawing recognizability (see Fig. 3).",
+      "text_id": 92,
+      "paragraph_id": 33,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, this effect of age on drawing recognizability was consistent across the twelve object categories (see Fig. 4). represent 95% confidence intervals. order of average recognizability.",
+      "text_id": 93,
+      "paragraph_id": 33,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "U.S. adult recognizability ratings are visualized in purple and Kenyan adult recognizability ratings are visualized in blue.",
+      "text_id": 94,
+      "paragraph_id": 33,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Error bars represent 95% confidence intervals.",
+      "text_id": 95,
+      "paragraph_id": 33,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To explore whether drawing recognizability was positively related to children's drawing experiences, an exploratory linear regression was fit to each child's aggregate drawing recognizability score, investigating effects of drawing frequency and age and the interaction CHILDREN'S PRODUCTION OF LINE DRAWINGS between the two variables, with covariates for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education.",
+      "text_id": 96,
+      "paragraph_id": 34,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We found main effects of child age (𝑏 = 0.05, 95% CI [0.02,0.07], 𝑡(111) = 4.21, 𝑝 < .001) and tracing ability (𝑏 = 0.17, 95% CI [0.12,0.21], 𝑡(111) = 7.47, 𝑝 < .001), and an interaction between drawing frequency and age (𝑏 = -0.02, 95% CI [-0.04, -0.01], 𝑡(111) = -2.69, 𝑝 = .008), such that the positive relation between drawing frequency and drawing recognizability was stronger for younger children (see Fig. 5).",
+      "text_id": 97,
+      "paragraph_id": 34,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "All other variables were not significant (p > .22).",
+      "text_id": 98,
+      "paragraph_id": 34,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "For full regression results, see Table 1.",
+      "text_id": 99,
+      "paragraph_id": 34,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, we compared the full drawing experience model to two simpler models.",
+      "text_id": 100,
+      "paragraph_id": 35,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The full drawing experience model was a linear regression fit to drawing recognizability scores, including effects of child age and drawing frequency and the interaction between the two, with covariates for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education.",
+      "text_id": 101,
+      "paragraph_id": 35,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The first simpler model, without a child age and drawing frequency interaction term, was a linear regression fit to drawing recognizability scores, including effects of child age and drawing frequency, with covariates for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education.",
+      "text_id": 102,
+      "paragraph_id": 35,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The second simpler model, which did not include drawing frequency at all, was a linear regression fit to drawing recognizability scores, including effects of child age, tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education.",
+      "text_id": 103,
+      "paragraph_id": 35,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The full model fit the data better than both the first simpler model, adjusted R-squared = .74 and .73 respectively, F(1, 111) = 7.25, p = .01, and the second simpler model, adjusted R-squared = .74 and .73 respectively, F(2, 111) = 3.98, p = .02).",
+      "text_id": 104,
+      "paragraph_id": 35,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, drawing CHILDREN'S PRODUCTION OF LINE DRAWINGS experience, child age, and the interaction between the two are important variables when accounting for individual variation in children's drawing recognizability.",
+      "text_id": 105,
+      "paragraph_id": 35,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To determine whether drawing recognizability was related specifically to children's drawing experiences, as opposed to children's general home environments, we also explored whether drawing recognizability related to any of the control variables and their age interactions.",
+      "text_id": 106,
+      "paragraph_id": 36,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To explore the role of tracing ability, an exploratory linear regression was fit to each child's aggregate drawing recognizability score, investigating fixed effects for tracing ability and age and the interaction between the two variables, controlling for drawing frequency, frequency of childdirected speech, frequency of play, number of toys, and maternal education.",
+      "text_id": 107,
+      "paragraph_id": 37,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We found main effects of child age (𝑏 = 0.06, 95% CI [0.03,0.08], 𝑡(111) = 4.94, 𝑝 < .001) and tracing ability (𝑏 = 0.13, 95% CI [0.07,0.18], 𝑡(111) = 4.59, 𝑝 < .001), and an interaction between tracing ability and age (𝑏 = -0.03, 95% CI [-0.05, -0.01], 𝑡(111) = -2.74, 𝑝 = .007), such that the positive relation between tracing ability and drawing recognizability was stronger for younger children.",
+      "text_id": 108,
+      "paragraph_id": 37,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "All other variables were not significant (p > .40).",
+      "text_id": 109,
+      "paragraph_id": 37,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "For all other home environment variables, exploratory linear regressions were fit to each child's aggregate drawing recognizability score, investigating fixed effects for the home environment variable (e.g., child-directed speech) and age and the interaction between the two variables, controlling for the other home environment variables (e.g., play, toys, maternal education).",
+      "text_id": 110,
+      "paragraph_id": 38,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, we conducted four exploratory linear regressions, one for each home environment variable (i.e., child-directed speech, play, toys, maternal education).",
+      "text_id": 111,
+      "paragraph_id": 38,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In all four regressions, we found main effects of child age (all p-values < .001) and tracing ability (all pvalues < .001).",
+      "text_id": 112,
+      "paragraph_id": 38,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "All other main effects and interactions were not significant (all p-values > .33).",
+      "text_id": 113,
+      "paragraph_id": 38,
+      "section_id": 14,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Overall, drawing experience and tracing ability, but none of the other control variables (i.e., child-directed speech, frequency of play, number of toys, and maternal education), was related to drawing recognizability.",
+      "text_id": 114,
+      "paragraph_id": 39,
+      "section_id": 15,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Figure 5.",
+      "text_id": 115,
+      "paragraph_id": 40,
+      "section_id": 15,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Data visualization showing that drawing experience positively correlates with drawing recognizability for younger children.",
+      "text_id": 116,
+      "paragraph_id": 40,
+      "section_id": 15,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The interaction between age (measured as a continuous variable) and drawing experience on recognizability is significant in the U.S. adult recognizability dataset (p = .008), but only marginally significant in the Kenya adult recognizability dataset (p = .056).",
+      "text_id": 117,
+      "paragraph_id": 40,
+      "section_id": 15,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "No caregivers selected 1 (i.e., child never drew in the past month) on the Frequency of Drawing Likert scale.",
+      "text_id": 118,
+      "paragraph_id": 40,
+      "section_id": 15,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Error bars represent 95% confidence intervals.",
+      "text_id": 119,
+      "paragraph_id": 40,
+      "section_id": 15,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "books/toys?",
+      "text_id": 120,
+      "paragraph_id": 41,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "If yes, how many?\").",
+      "text_id": 121,
+      "paragraph_id": 41,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "A confirmatory factor analysis suggested that this four-item factor had an acceptable fit (RMSEA = .090).",
+      "text_id": 122,
+      "paragraph_id": 41,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "However, we found that a drawing experience model -specifically, a linear regression fit to drawing recognizability scores (correctly or incorrectly identified) including effects of child age and drawing frequency and the interaction between the two -better fit the data than an aggregated factor model -specifically, a linear regression fit to drawing recognizability scores (correctly or incorrectly identified) including fixed effects for child age and the aggregate homeitem factor and the interaction between the two (AIC = -110.02 and -104.83 respectively; 𝛥AIC = -5.19).",
+      "text_id": 123,
+      "paragraph_id": 42,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, the output of the linear regression fit to drawing recognizability scores (correctly or incorrectly identified) including fixed effects for child age and the aggregate homeitem factor and the interaction between the two showed a main effect of age (𝑏 = 0.11, 95% CI [0.10,0.13], 𝑡(116) = 13.32, 𝑝 < .001), but no other main effects or interactions (all p's > .38), suggesting that children's general home environments did not relate to their drawing recognizability scores.",
+      "text_id": 124,
+      "paragraph_id": 42,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Finally, we ran the same analyses, but fit to Kenyan adult recognizability scores rather than U.S. adult recognizability scores.",
+      "text_id": 125,
+      "paragraph_id": 43,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Results from the analyses involving U.S. adult recognizability ratings and the analyses involving Kenyan adult recognizability ratings were largely identical (see Appendix B for full Kenyan adult recognizability score results).",
+      "text_id": 126,
+      "paragraph_id": 43,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In both the U.S. adult and Kenyan adult recognizability datasets, children's drawing recognizability increased with age and tracing ability.",
+      "text_id": 127,
+      "paragraph_id": 43,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "However, while there was a significant interaction between children's age and drawing experience on their drawing recognizability in the U.S. adult recognizability dataset, this interaction was only marginally significant in the Kenyan adult recognizability dataset (𝑏 = -0.01, 95% CI [-0.03,0.00], 𝑡(111) = -1.93, 𝑝 = .056).",
+      "text_id": 128,
+      "paragraph_id": 43,
+      "section_id": 16,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "How does drawing ability develop in cultures with more variable visual media exposure and drawing experiences in early childhood?",
+      "text_id": 129,
+      "paragraph_id": 44,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We found steady age-related improvement in the recognizability of drawings from 4-to 9-year-olds growing up in Kisumu, Kenya, an environment with relatively less visual media compared to urban and suburban Western convenience sample environments.",
+      "text_id": 130,
+      "paragraph_id": 44,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Similar to prior work, we also found that children's developing visuomotor abilities do not account for all of the developmental change in their drawing abilities.",
+      "text_id": 131,
+      "paragraph_id": 44,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, these age-related results were robust across two separate datasets, one involving recognizability ratings from U.S. adults and another involving recognizability ratings from Kenyan adults.",
+      "text_id": 132,
+      "paragraph_id": 44,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, low-to-middle-income Kisumu children growing up in an environment with relatively less access to drawing materials show a similar age-related developmental trajectory to middle-to-high-income children from U.S. and Chinese convenience samples growing up in environments with relatively more access to drawing materials (Long et al., 2023).",
+      "text_id": 133,
+      "paragraph_id": 44,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In Kisumu, Beijing, and San Jose, 8-and 9-year-olds produced the most recognizable drawings, while younger children's drawings were less recognizable.",
+      "text_id": 134,
+      "paragraph_id": 44,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, individual differences analyses found that younger children who drew more frequently in the past month produced more recognizable drawings than their counterparts who drew less frequently in the past month, though this result was only marginally significant in the Kenyan adult recognizability dataset.",
+      "text_id": 135,
+      "paragraph_id": 45,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, while the overall dataset suggests similar age-related CHILDREN'S PRODUCTION OF LINE DRAWINGS developmental trajectories in three contexts despite contextual variations in drawing opportunities and visual media experience, the finding that younger children's drawing experiences positively relate to their drawing production shows that some minor amount of drawing experience is likely still necessary for the development of drawing production when the capacity first emerges in ontogenesis.",
+      "text_id": 136,
+      "paragraph_id": 45,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "By investigating variation in drawing experience and drawing recognizability within a single early childhood context, we avoid potential confounding by differences such as translation of task instructions and language spoken in the home, which are more likely to differ across geographically diverse contexts (Bohn et al., 2024).",
+      "text_id": 137,
+      "paragraph_id": 45,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, by isolating the effects of specific variables (i.e., drawing experience) from broader effects of culture and context, we might expect the present findings (i.e., the possible relation between drawing experience and production) to be more likely generalize to children growing up in other diverse cultures and contexts.",
+      "text_id": 138,
+      "paragraph_id": 45,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "However, more empirical research is necessary to definitively investigate the generalizability of the present findings.",
+      "text_id": 139,
+      "paragraph_id": 45,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, the present research also explored the effects of not only drawing experience (e.g., experiences drawing with pens, pencils, markers), but also overall home environment (e.g., number of toys, drawing materials, picture books, and posters in the home) on children's drawing production.",
+      "text_id": 140,
+      "paragraph_id": 46,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The present results suggest a specific link between drawing experience and drawing production, independent of other home environment factors, such as overall presence of visual representations and toys in the home.",
+      "text_id": 141,
+      "paragraph_id": 46,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Consequently, the present research suggests that, for younger children, direct experiences with creating drawings, rather than experience viewing visual media, improve drawing abilities.",
+      "text_id": 142,
+      "paragraph_id": 46,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "However, future research should investigate the relation between drawing production and other kinds of visual media experience (e.g., playing with CHILDREN'S PRODUCTION OF LINE DRAWINGS tablets), which were not measured in the present research.",
+      "text_id": 143,
+      "paragraph_id": 46,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "While the present research finds a positive relation between drawing experience on drawing production, it is possible that overall visual media experience is also positively related to children's developing drawing production abilities.",
+      "text_id": 144,
+      "paragraph_id": 46,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Our work has some limitations.",
+      "text_id": 145,
+      "paragraph_id": 47,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "For example, we made the methodological choice to use the same object categories as previous drawing studies (Long et al., 2023), in order to better license future cross-contextual comparisons (Cohn, 2014; Du et al., 2026; Restoy et al., 2022).",
+      "text_id": 146,
+      "paragraph_id": 47,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "While the majority of the categories were appropriate for Kisumu children, we note that some categories might be less appropriate.",
+      "text_id": 147,
+      "paragraph_id": 48,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "For example, local collaborators noted that rabbits are uncommon in Kisumu, and children's rabbit drawings were indeed less recognizable than their other drawings (see Fig. 4).",
+      "text_id": 148,
+      "paragraph_id": 48,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, we caution against using the present data as an absolute measure of Kisumu children's drawing production abilities, as children would likely have produced more recognizable drawings if prompted with more familiar categories.",
+      "text_id": 149,
+      "paragraph_id": 48,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Due to methodological differences between the present study (i.e., conducted using marker and paper, using a category which is less familiar) and previous research with U.S. and Chinese children (i.e., conducted using tablets, using only familiar categories), we note that the present data are not useful for comparisons of overall performance across contexts (Frank et al., 2024), but rather are useful for examining whether the same broad patterns of performance emerge in multiple contexts.",
+      "text_id": 150,
+      "paragraph_id": 48,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Nonetheless, the familiarity, or lack thereof, of a category may lead to interesting future research questions: for example, what might children draw if asked to draw broad superordinate categories, such as animals or objects?",
+      "text_id": 151,
+      "paragraph_id": 48,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Future research might investigate how world knowledge, as well as drawing experience, affects children's drawing production.",
+      "text_id": 152,
+      "paragraph_id": 48,
+      "section_id": 17,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, while the present research establishes a correlational link between children's drawing experience and the recognizability of their drawings, future research might better establish a more direct causal link between the two variables through experimental training studies or, at a minimum, longitudinal designs.",
+      "text_id": 153,
+      "paragraph_id": 49,
+      "section_id": 18,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Future research might also consider including longer caregiver questionnaires with more detailed measures of children's home environments and experiences (e.g., including measures of various kinds of play, paternal education in addition to maternal education).",
+      "text_id": 154,
+      "paragraph_id": 49,
+      "section_id": 18,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Overall, the present findings show that Kisumu, Kenya children growing up in an environment with less visual media relative to urban and suburban Western convenience sample environments show age-related improvements in their drawing production.",
+      "text_id": 155,
+      "paragraph_id": 50,
+      "section_id": 18,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "This developmental trajectory is remarkably similar to San Jose, U.S. children and Beijing, China children growing up in different (i.e., relatively picture-frequent) contexts (Long et al., 2023).",
+      "text_id": 156,
+      "paragraph_id": 50,
+      "section_id": 18,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, we leverage the large degree of within-context variation in Kisumu to show that drawing experience is positively related to drawing recognizability for young children.",
+      "text_id": 157,
+      "paragraph_id": 50,
+      "section_id": 18,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "These findings provide insight into how children worldwide become competent communicators of visual information. vocational training,5 = polytechnic,6 = university degree,7 = master's or professional degree,8 = doctoral degree). 79 children who participated in the study reported in the present article also participated in another study reported in a separate article (Zhu et al., 2026) containing descriptive statistics of Kisumu children's home environments.",
+      "text_id": 158,
+      "paragraph_id": 50,
+      "section_id": 18,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, the descriptive statistics from these two articles should not be treated as independent samples.",
+      "text_id": 159,
+      "paragraph_id": 50,
+      "section_id": 18,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Data collection with Kenyan children was approved by the Kenya Medical Research Institute (KEMRI), the National Commission for Science, Technology, and Innovation (NACOSTI), the local Kisumu County government, and Stanford University's Institutional Review Board.",
+      "text_id": 160,
+      "paragraph_id": 52,
+      "section_id": 20,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Data collection with U.S. and Kenyan adults was approved by Stanford University's Institutional Review Board.",
+      "text_id": 161,
+      "paragraph_id": 52,
+      "section_id": 20,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "This work was supported by a SSHRC Postdoctoral Fellowship to RZ.",
+      "text_id": 162,
+      "paragraph_id": 52,
+      "section_id": 20,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The authors declare that there is no conflict of interest.",
+      "text_id": 163,
+      "paragraph_id": 53,
+      "section_id": 21,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Acknowledgments.",
+      "text_id": 164,
+      "paragraph_id": 54,
+      "section_id": 21,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We are grateful to Elizabeth Osore and Gabriel Ochieng Mange for assistance with data collection, as well as to the children and parents who made this research possible.",
+      "text_id": 165,
+      "paragraph_id": 54,
+      "section_id": 21,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Caregiver questionnaire items involved in the factor analysis Do you have picture books in your home?",
+      "text_id": 166,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "If yes, how many?",
+      "text_id": 167,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(any number) Do you have drawing materials in your home?",
+      "text_id": 168,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "If yes, how many?",
+      "text_id": 169,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(any number) Do you have toys in your home?",
+      "text_id": 170,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "If yes, how many?",
+      "text_id": 171,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(any number) Does your house have pictures / posters / paintings / calendars on the wall?",
+      "text_id": 172,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "If yes, how many?",
+      "text_id": 173,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(any number) Do you have a television in your home?",
+      "text_id": 174,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "If yes, how many?",
+      "text_id": 175,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(any number)",
+      "text_id": 176,
+      "paragraph_id": 55,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In the past month, how often did you play with your child?",
+      "text_id": 177,
+      "paragraph_id": 56,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(1 = never,5 = all of the time)",
+      "text_id": 178,
+      "paragraph_id": 56,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In the past month, how often did you talk to your child, even when you were busy?",
+      "text_id": 179,
+      "paragraph_id": 57,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(1 = never,5 = all of the time)",
+      "text_id": 180,
+      "paragraph_id": 57,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In the past month, how often did you look at picture books with your child?",
+      "text_id": 181,
+      "paragraph_id": 58,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(1 = never,5 = all of the time)",
+      "text_id": 182,
+      "paragraph_id": 58,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In the past month, how often did your child draw using pens, pencils, crayons, or markers?",
+      "text_id": 183,
+      "paragraph_id": 59,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(1 = never,5 = all of the time)",
+      "text_id": 184,
+      "paragraph_id": 59,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In the past month, how often did your child draw using other materials?",
+      "text_id": 185,
+      "paragraph_id": 60,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(1 = never,5 = all of the time)",
+      "text_id": 186,
+      "paragraph_id": 60,
+      "section_id": 22,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "What is the child's mother's highest level of education?",
+      "text_id": 187,
+      "paragraph_id": 61,
+      "section_id": 23,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "(1 = primary school or below,2 = junior secondary school,3 = senior secondary school,4 = vocational training,5 = polytechnic,6 = university degree,7 = master's or professional degree,8 = doctoral degree)",
+      "text_id": 188,
+      "paragraph_id": 61,
+      "section_id": 23,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We ran the same analyses, but fit to Kenyan adult recognizability scores rather than U.S.",
+      "text_id": 189,
+      "paragraph_id": 62,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "adult recognizability scores.",
+      "text_id": 190,
+      "paragraph_id": 63,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To investigate developmental differences in drawing recognizability, we fit a preregistered mixed-effects model to drawing Kenyan adult recognizability scores (correctly or incorrectly identified), including a fixed effect for child age, a random slope for the effect of age on each object category, and a random intercept for each child.",
+      "text_id": 191,
+      "paragraph_id": 63,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Drawing recognizability increased with age (𝛽 \" = 0.53, 95% CI [0.44,0.62], 𝑧 = 11.64, 𝑝 < .001).",
+      "text_id": 192,
+      "paragraph_id": 63,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We next ran an analysis controlling for children's tracing abilities.",
+      "text_id": 193,
+      "paragraph_id": 64,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "A preregistered mixedeffects model was fit to drawing recognizability scores (correctly or incorrectly identified), including fixed effects for child age and tracing abilities, a random slope for the effect of age on each object category, and a random intercept for each child.",
+      "text_id": 194,
+      "paragraph_id": 64,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "This model showed main effects of age (𝛽 \" = 0.17, 95% CI [0.05,0.28], 𝑧 = 2.90, 𝑝 = .004) and tracing ability (𝛽 \" = 0.97, 95% CI [0.74,1.20], 𝑧 = 8.32, 𝑝 < .001) on drawing recognizability.",
+      "text_id": 195,
+      "paragraph_id": 64,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Moreover, this effect of age on drawing recognizability was consistent across the twelve object categories (see Fig. 4).",
+      "text_id": 196,
+      "paragraph_id": 64,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To explore whether drawing recognizability was positively related to children's drawing experiences, an exploratory linear regression was fit to each child's aggregate drawing recognizability score, investigating fixed effects for drawing frequency and age and the",
+      "text_id": 197,
+      "paragraph_id": 65,
+      "section_id": 24,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We also explored whether any of the control variables interacted with age.",
+      "text_id": 198,
+      "paragraph_id": 66,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "To explore the role of tracing ability, an exploratory linear regression was fit to each child's aggregate drawing recognizability score, investigating fixed effects for tracing ability and age and the interaction between the two variables, controlling for drawing frequency, frequency of child-directed speech, frequency of play, number of toys, and maternal education.",
+      "text_id": 199,
+      "paragraph_id": 66,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "We found main effects of child age For all other home environment variables, exploratory linear regressions were fit to each child's aggregate drawing recognizability score, investigating fixed effects for the home environment variable (e.g., child-directed speech) and age and the interaction between the two variables, controlling for the other home environment variables (e.g., play, toys, maternal education).",
+      "text_id": 200,
+      "paragraph_id": 66,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Thus, we conducted four exploratory linear regressions, one for each home environment variable (i.e., child-directed speech, play, toys, maternal education).",
+      "text_id": 201,
+      "paragraph_id": 66,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "In all four regressions, we found main effects of child age (all p-values < .004) and tracing ability (all pvalues < .001).",
+      "text_id": 202,
+      "paragraph_id": 66,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "All other main effects and interactions were not significant (all p-values > .30).",
+      "text_id": 203,
+      "paragraph_id": 66,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Overall, drawing experience and tracing ability, but none of the other control variables (i.e., child-directed speech, frequency of play, number of toys, and maternal education) related to drawing recognizability.",
+      "text_id": 204,
+      "paragraph_id": 67,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Table 3.",
+      "text_id": 205,
+      "paragraph_id": 67,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Descriptive statistics across home environments in Kisumu, Kenya.",
+      "text_id": 206,
+      "paragraph_id": 67,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Questions 1-5 were answered on a 5-point Likert scale (1 = never,2 = rarely,3 = sometimes,4 = most of the time,5 = all of the time).",
+      "text_id": 207,
+      "paragraph_id": 67,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Question 11 was answered on a 8-point ordinal scale (1 = primary school or below,2 = junior secondary school or below,3 = senior secondary school or below,4 =",
+      "text_id": 208,
+      "paragraph_id": 67,
+      "section_id": 25,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Antonoplis, S. (2023). Studying socioeconomic status: Conceptual problems and an alternative path forward. Perspectives on Psychological Science, 18(2), 275-292.",
+      "text_id": 209,
+      "paragraph_id": 68,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Barrett, M. D., & Light, P. H. (1976). Symbolism and in℡lectual realism in children's drawings. British Journal of Educational Psychology, 46(2), 198-202. http://doi.org/10.1111/j.2044-8279.1976.tb02312.x",
+      "text_id": 210,
+      "paragraph_id": 69,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Bohn, M., Fong, F. T. K., Pope-Caldwell, S., Stengelin, R., & Haun, D. B. M. (2024). Understanding cultural variation in cognition one child at a time. Nature Reviews Psychology, 3(10), 641-643. http://doi.org/10.1038/s44159-024-00351-8",
+      "text_id": 211,
+      "paragraph_id": 70,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Bova, S. M., Fazzi, E., Giovenzana, A., Montomoli, C., Signorini, S. G., Zoppello, M., & Lanzi, G. (2007). The development of visual object recognition in school-age children. Developmental Neuropsychology, 31(1), 79-102. http://doi.org/10.1207/s15326942dn3101_5",
+      "text_id": 212,
+      "paragraph_id": 71,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Bremner, J. G., & Moore, S. (1984). Prior visual inspection and object naming: Two factors that enhance hidden feature inclusion in young children's drawings. British Journal of Developmental Psychology, 2(4), 371-376. http://doi.org/10.1111/j.2044-835X.1984.tb00944.x",
+      "text_id": 213,
+      "paragraph_id": 72,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Callaghan, T. C. (1999). Early understanding and production of graphic symbols. Child Development, 70(6), 1314-1324. http://doi.org/10.1111/1467-8624.00096",
+      "text_id": 214,
+      "paragraph_id": 73,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Cohn, N. (2014). Framing \"I can't draw\": The influence of cultural frames on the development of drawing. Culture & Psychology, 20(1), 102-117.",
+      "text_id": 215,
+      "paragraph_id": 74,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Draper, C. E., Barnett, L. M., Cook, C. J., Cuartas, J. A., Howard, S. J., McCoy, D. C., … Yousafzai, A. K. (2022). Publishing child development research from around the world: An unfair playing field resulting in most of the world's child population under-represented in research. Infant and Child Development. http://doi.org/10.1002/icd.2375",
+      "text_id": 216,
+      "paragraph_id": 75,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Du, H., Sepuri, T., Maheshwari, U., Zhu, R., Arieda, J.O., & Long, B. (2026). Structure and diversity in children's line drawings of object categories across four international contexts. Proceedings of the 9 th Annual Conference of Computational Cognitive Neuroscience.",
+      "text_id": 217,
+      "paragraph_id": 76,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Fan, J. E., Bainbridge, W. A., Chamberlain, R., & Wammes, J. D. (2023). Drawing as a versatile cognitive tool. Nature Reviews Psychology, 2(9), 556-568. http://doi.org/10.1038/s44159-023-00212-w",
+      "text_id": 218,
+      "paragraph_id": 77,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Freeman, N. H., & Janikoun, R. (1972). Intellectual realism in children's drawings of a familiar object with distinctive features. Child Development, 43(3), 1116-1121.",
+      "text_id": 219,
+      "paragraph_id": 78,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Hawkins, R., Sano, M., Goodman, N., and Fan, J. (2023). Visual resemblance and interaction history jointly constrain pictorial meaning. Nature Communications.",
+      "text_id": 220,
+      "paragraph_id": 79,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Hoffmann, D. L., Standish, C. D., García-Diez, M., Pettitt, P. B., Milton, J. A., Zilhão, J., … Pike, A. W. G. (2018). U-th dating of carbonate crusts reveals neandertal origin of iberian cave art. Science, 359(6378), 912-915. http://doi.org/10.1126/science.aap7778CHILDREN'SPRODUCTIONOFLINEDRAWINGS",
+      "text_id": 221,
+      "paragraph_id": 80,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Huey, H., Lu, X., Walker, C.M., & Fan, J.E. (2023). Explanatory drawings prioritize functional properties at the expense of visual fidelity. Cognition.",
+      "text_id": 222,
+      "paragraph_id": 81,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Karmiloff-Smith, A. (1990). Constraints on representational change: Evidence from children's drawing. Cognition, 34(1), 57-83. http://doi.org/10.1016/0010-0277(90)90031-E",
+      "text_id": 223,
+      "paragraph_id": 82,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Light, P., & McEwen, F. (1987). Drawings as messages: The effect of a communication game upon production of view-specific drawings. British Journal of Developmental Psychology, 5(1), 53-59. http://doi.org/10.1111/j.2044-835X.1987.tb01041.x",
+      "text_id": 224,
+      "paragraph_id": 83,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Long, B., Fan, J. E., Huey, H., Chai, Z., & Frank, M. C. (2024). Parallel developmental changes in children's production and recognition of line drawings of visual concepts. Nature Communications, 15(1), 1191. http://doi.org/10.1038/s41467-023-44529-9",
+      "text_id": 225,
+      "paragraph_id": 84,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Long, B., Wang, Y., Christie, S., Frank, M. C., & Fan, J. E. (2023). Developmental changes in drawing production under different memory demands in a U.S. and Chinese sample. Developmental Psychology, 59(10), 1784-1793. http://doi.org/10.1037/dev0001600",
+      "text_id": 226,
+      "paragraph_id": 85,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Matthews, J. (1984). Children drawing: Are young children really scribbling? Early Child Development and Care, 18, 1-39.",
+      "text_id": 227,
+      "paragraph_id": 86,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Matthews, J. (1998). The representation of events and objects in the drawings of young children from Singapore and London: Implications for the curriculum. Early Years, 19, 90-109.",
+      "text_id": 228,
+      "paragraph_id": 87,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Restoy, S., Martinet, L., Sueur, C., & Pelé, M. (2022). Draw yourself: How culture influences drawings by children between the ages of two and fifteen. Frontiers in Psychology, 13, 940617. CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "text_id": 229,
+      "paragraph_id": 88,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Singh, L., Barokova, M. D., Baumgartner, H. A., Lopera-Perez, D. C., Omane, P. O., Sheskin, M., … Frank, M. C. (2024). A unified approach to demographic data collection for research with young children across diverse cultures. Developmental Psychology, 60(2), 211-227. http://doi.org/10.1037/dev0001623",
+      "text_id": 230,
+      "paragraph_id": 89,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Sitton, R., & Light, P. (1992). Drawing to differentiate: Flexibility in young children's human figure drawings. British Journal of Developmental Psychology, 10(1), 25-33. http://doi.org/10.1111/j.2044-835X.1992.tb00560.x",
+      "text_id": 231,
+      "paragraph_id": 90,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Walker, C. M., Walker, L. B., & Ganea, P. A. (2013). The role of symbol-based experience in early learning and transfer from pictures: Evidence from Tanzania. Developmental Psychology, 49(7), 1315-1324. http://doi.org/10.1037/a0029483",
+      "text_id": 232,
+      "paragraph_id": 91,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Were, V., Foley, L., Turner-Moss, E., Mogo, E., Wadende, P., Musuva, R., & Obonyo, C. (2022). Comparison of household socioeconomic status classification methods and effects on risk estimation: Lessons from a natural experimental study, kisumu, western kenya. International Journal for Equity in Health, 21, 47. http://doi.org/10.1186/s12939-022-01652-1",
+      "text_id": 233,
+      "paragraph_id": 92,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Zhu, R., Kilonzo, T. N., Engelmann, J. M., & Gopnik, A. (2025). Investigating the validity of picture-based assessments across cultures and contexts: Evidence from young children in Kenya and the United States. Developmental Psychology. http://doi.org/10.1037/dev0002050",
+      "text_id": 234,
+      "paragraph_id": 93,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "CHILDREN'S PRODUCTION OF LINE DRAWINGS Zhu, R., Kilonzo, T.N., Zhu, L.Z., Fan, J.E., & Frank, M.C. (2026). Cross-contextual variability in children's early understanding of visual media. Topics in Cognitive Science, 18, e70034. doi: 10.1111/tops.70034",
+      "text_id": 235,
+      "paragraph_id": 94,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Zhu, R., Martinez-Krams, M., Arieda, J. O., Kilonzo, T. N., Fan, J. E., & Frank, M. C. (2026). Measuring U.S. and Kenyan children's vocabularies using object, photograph, cartoon, and line drawing stimuli. PsyArxiv. https://osf.io/preprints/psyarxiv/vdhfu_v1",
+      "text_id": 236,
+      "paragraph_id": 95,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Zhu, R., Pitchik, H. O., Kilonzo, T. N., Engelmann, J., Fernald, L. C., & Gopnik, A. (2025). The development of picture comprehension across early environments: Evidence from urban and rural toddlers in western Kenya. Developmental Science, 28(1), e13579. http://doi.org/10.1111/desc.13579",
+      "text_id": 237,
+      "paragraph_id": 96,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "interaction between the two variables, controlling for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education. We found main effects of child age (𝑏 = 0.03, 95% CI [0.01,0.05], 𝑡(111) = 3.08, 𝑝 = .003) and tracing ability (𝑏 = 0.17, 95% CI [0.13,0.21], 𝑡(111) = 8.29, 𝑝 < .001). The interaction between drawing frequency and age was marginally significant (𝑏 = -0.01, 95% CI [-0.03,0.00], 𝑡(111) = -1.93, 𝑝 = .056), such that the positive relation between drawing frequency and drawing recognizability was stronger for younger children (see Fig 5). All other variables were not significant (p > .35). For full regression results, see Table 2. Moreover, we compared the full drawing experience model to two simpler models. The full drawing experience model was a linear regression fit to drawing recognizability scores, including effects of child age and drawing frequency and the interaction between the two, with covariates for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education. The first simpler model, without a child age and drawing frequency interaction term, was a linear regression fit to drawing recognizability scores, including effects of child age and drawing frequency, with covariates for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education. The second simpler model, which did not include drawing frequency at all, was a linear regression fit to drawing recognizability scores, including effects of child age, tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education. The full model did not fit the data better than either the first simpler model, adjusted R-squared = .73 and .72 respectively, F(1, 111) = 3.73, p = .06, or the second simpler model, adjusted R-squared = .73 and .73 respectively, F(2, 111) = 2.32, p = .10).",
+      "text_id": 238,
+      "paragraph_id": 97,
+      "section_id": 26,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "CHILDREN . Preregistration, materials, deidentified data, and analysis scripts are publicly available in an OSF repository (https://osf.io/wbmze).Participants.A preregistered sample of 120 4-to 9-year-olds (M = 6.96 years, SD = 1.70 years, range = 4.01 -9.89 years, 58 girls, 62 boys, 20 children in each 1-year age bin) growing up in Kisumu, Kenya participated. All children in the sample, except for one 4-year-old, were already attending daycare or school. Researchers tested three additional 5-year-olds, whose data was excluded due to experimenter error (two children) and a failure to comply with the instructions (one child who only wrote alphabet letters, rather than drawing).Children were recruited from a local database maintained by a local non-profit organization, the Safe Water and AIDS Project (SWAP), and participated in the experiment in a quiet room at the SWAP office. The experiment was approved by a U.S. university's Committee for the Protection of Human Subjects, as well as by the Kenya Medical Research Institute (KEMRI), the National Commission for Science, Technology, and Innovation (NACOSTI), and the local Kisumu County government. All parents of child participants provided informed consent. All data were collected in August and September 2024.",
+      "text_id": 239,
+      "paragraph_id": 98,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Figure 1. Tracing examples across age groups. Each row shows all five tracings from an",
+      "text_id": 240,
+      "paragraph_id": 99,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Figure 2. Drawing examples across age groups. Each row shows all twelve drawings from an",
+      "text_id": 241,
+      "paragraph_id": 100,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Figure 3. Drawing recognizability increases with age, collapsing across categories. Error bars",
+      "text_id": 242,
+      "paragraph_id": 101,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Figure 4. Drawing recognizability increases with age, across all categories, listed in descending",
+      "text_id": 243,
+      "paragraph_id": 102,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "( 𝑏 = 0.04, 95% CI [0.02,0.06], 𝑡(111) = 3.73, 𝑝 < .001) and tracing ability (𝑏 = 0.14, 95% CI [0.09,0.19], 𝑡(111) = 5.53, 𝑝 < .001), and an interaction between tracing ability and age (𝑏 = -0.02, 95% CI [-0.04,0.00], 𝑡(111) = -2.30, 𝑝 = .023), such that the positive relation between tracing ability and drawing recognizability was stronger for younger children. All other variables were not significant (p > .41).",
+      "text_id": 244,
+      "paragraph_id": 103,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Table 1 Model coefficients of a linear regression predicting children's average drawing recognizabilityscores, where recognizability ratings are provided by U.S. adults.",
+      "text_id": 245,
+      "paragraph_id": 104,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Table 2 Model coefficients of a linear regression predicting children's average drawing recognizabilityscores, where recognizability ratings are provided by Kenyan adults.",
+      "text_id": 246,
+      "paragraph_id": 105,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    }
+  ],
+  "section": [
+    {
+      "section_id": 1,
+      "header": "Abstract",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "abstract"
+    },
+    {
+      "section_id": 2,
+      "header": "Introduction",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 3,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 4,
+      "header": "Stimuli & Procedure.",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 5,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 6,
+      "header": "Tracing Trials.",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 7,
+      "header": "Drawing Trials.",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 8,
+      "header": "Caregiver Questionnaire.",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 9,
+      "header": "Measuring Tracing Accuracy.",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 10,
+      "header": "Measuring Drawing Recognizability -U.S. Adults.",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 11,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 12,
+      "header": "Measuring Drawing Recognizability -Kenyan Adults.",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 13,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 14,
+      "header": "Results",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "results"
+    },
+    {
+      "section_id": 15,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "results"
+    },
+    {
+      "section_id": 16,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "results"
+    },
+    {
+      "section_id": 17,
+      "header": "General Discussion",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "discussion"
+    },
+    {
+      "section_id": 18,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "discussion"
+    },
+    {
+      "section_id": 19,
+      "header": "Appendix D -Correlation matrix of variables included in individual differences analyses",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "discussion"
+    },
+    {
+      "section_id": 20,
+      "header": null,
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "funding"
+    },
+    {
+      "section_id": 21,
+      "header": null,
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "coi"
+    },
+    {
+      "section_id": 22,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "appendix"
+    },
+    {
+      "section_id": 23,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "appendix"
+    },
+    {
+      "section_id": 24,
+      "header": "Appendix B -Kenyan Adult Recognizability Scores",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "appendix"
+    },
+    {
+      "section_id": 25,
+      "header": "CHILDREN'S PRODUCTION OF LINE DRAWINGS",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "appendix"
+    },
+    {
+      "section_id": 26,
+      "header": "References",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "references"
+    }
+  ],
+  "url": [
+    {
+      "url_id": 1,
+      "href": "https://osf.io/wbmze",
+      "link_text": null,
+      "text_id": 1,
+      "start": 115,
+      "end": 135
+    }
+  ],
+  "bib": [
+    {
+      "bib_id": 1,
+      "text_id": 209,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Studying socioeconomic status: Conceptual problems and an alternative path forward",
+      "authors": "Antonoplis, S",
+      "editors": null,
+      "publisher": null,
+      "year": 2023,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2023",
+      "container": "Perspectives on Psychological Science",
+      "volume": "18",
+      "issue": "2",
+      "first_page": "275",
+      "last_page": "292",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 2,
+      "text_id": 210,
+      "bib_type": "journal_article",
+      "doi": "10.1111/j.2044-8279.1976.tb02312.x",
+      "title": "Symbolism and in℡lectual realism in children's drawings",
+      "authors": "Barrett, M D; Light, P H",
+      "editors": null,
+      "publisher": null,
+      "year": 1976,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1976",
+      "container": "British Journal of Educational Psychology",
+      "volume": "46",
+      "issue": "2",
+      "first_page": "198",
+      "last_page": "202",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 3,
+      "text_id": 211,
+      "bib_type": "journal_article",
+      "doi": "10.1038/s44159-024-00351-8",
+      "title": "Understanding cultural variation in cognition one child at a time",
+      "authors": "Bohn, M; Fong, F T K; Pope-Caldwell, S; Stengelin, R; Haun, D B M",
+      "editors": null,
+      "publisher": null,
+      "year": 2024,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2024",
+      "container": "Nature Reviews Psychology",
+      "volume": "3",
+      "issue": "10",
+      "first_page": "641",
+      "last_page": "643",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 4,
+      "text_id": 212,
+      "bib_type": "journal_article",
+      "doi": "10.1207/s15326942dn3101_5",
+      "title": "The development of visual object recognition in school-age children",
+      "authors": "Bova, S M; Fazzi, E; Giovenzana, A; Montomoli, C; Signorini, S G; Zoppello, M; Lanzi, G",
+      "editors": null,
+      "publisher": null,
+      "year": 2007,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2007",
+      "container": "Developmental Neuropsychology",
+      "volume": "31",
+      "issue": "1",
+      "first_page": "79",
+      "last_page": "102",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 5,
+      "text_id": 213,
+      "bib_type": "journal_article",
+      "doi": "10.1111/j.2044-835x.1984.tb00944.x",
+      "title": "Prior visual inspection and object naming: Two factors that enhance hidden feature inclusion in young children's drawings",
+      "authors": "Bremner, J G; Moore, S",
+      "editors": null,
+      "publisher": null,
+      "year": 1984,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1984",
+      "container": "British Journal of Developmental Psychology",
+      "volume": "2",
+      "issue": "4",
+      "first_page": "371",
+      "last_page": "376",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 6,
+      "text_id": 214,
+      "bib_type": "journal_article",
+      "doi": "10.1111/1467-8624.00096",
+      "title": "Early understanding and production of graphic symbols",
+      "authors": "Callaghan, T C",
+      "editors": null,
+      "publisher": null,
+      "year": 1999,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1999",
+      "container": "Child Development",
+      "volume": "70",
+      "issue": "6",
+      "first_page": "1314",
+      "last_page": "1324",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 7,
+      "text_id": 215,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Framing \"I can't draw\": The influence of cultural frames on the development of drawing",
+      "authors": "Cohn, N",
+      "editors": null,
+      "publisher": null,
+      "year": 2014,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2014",
+      "container": "Culture & Psychology",
+      "volume": "20",
+      "issue": "1",
+      "first_page": "102",
+      "last_page": "117",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 8,
+      "text_id": 216,
+      "bib_type": "book",
+      "doi": "10.1002/icd.2375",
+      "title": "Publishing child development research from around the world: An unfair playing field resulting in most of the world's child population under-represented in research",
+      "authors": "Draper, C E; Barnett, L M; Cook, C J; Cuartas, J A; Howard, S J; Mccoy, D C; Yousafzai, A K",
+      "editors": null,
+      "publisher": null,
+      "year": 2022,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2022",
+      "container": null,
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 9,
+      "text_id": 217,
+      "bib_type": "book_chapter",
+      "doi": null,
+      "title": "Structure and diversity in children's line drawings of object categories across four international contexts",
+      "authors": "Du, H; Sepuri, T; Maheshwari, U; Zhu, R; Arieda, J O; Long, B",
+      "editors": null,
+      "publisher": null,
+      "year": 2026,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2026",
+      "container": "Proceedings of the 9 th Annual Conference of Computational Cognitive Neuroscience",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 10,
+      "text_id": 218,
+      "bib_type": "journal_article",
+      "doi": "10.1038/s44159-023-00212-w",
+      "title": "Drawing as a versatile cognitive tool",
+      "authors": "Fan, J E; Bainbridge, W A; Chamberlain, R; Wammes, J D",
+      "editors": null,
+      "publisher": null,
+      "year": 2023,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2023",
+      "container": "Nature Reviews Psychology",
+      "volume": "2",
+      "issue": "9",
+      "first_page": "556",
+      "last_page": "568",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 11,
+      "text_id": 219,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Intellectual realism in children's drawings of a familiar object with distinctive features",
+      "authors": "Freeman, N H; Janikoun, R",
+      "editors": null,
+      "publisher": null,
+      "year": 1972,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1972",
+      "container": "Child Development",
+      "volume": "43",
+      "issue": "3",
+      "first_page": "1116",
+      "last_page": "1121",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 12,
+      "text_id": 220,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Visual resemblance and interaction history jointly constrain pictorial meaning",
+      "authors": "Hawkins, R; Sano, M; Goodman, N; , Fan; , J",
+      "editors": null,
+      "publisher": null,
+      "year": 2023,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2023",
+      "container": "Nature Communications",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 13,
+      "text_id": 221,
+      "bib_type": "journal_article",
+      "doi": "10.1126/science.aap7778children'sproductionoflinedrawings",
+      "title": "U-th dating of carbonate crusts reveals neandertal origin of iberian cave art",
+      "authors": "Hoffmann, D L; Standish, C D; García-Diez, M; Pettitt, P B; Milton, J A; Zilhão, J; Pike, A W",
+      "editors": null,
+      "publisher": null,
+      "year": 2018,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2018",
+      "container": "Science",
+      "volume": "359",
+      "issue": "6378",
+      "first_page": "912",
+      "last_page": "915",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 14,
+      "text_id": 222,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Explanatory drawings prioritize functional properties at the expense of visual fidelity",
+      "authors": "Huey, H; Lu, X; Walker, C M; Fan, J E",
+      "editors": null,
+      "publisher": null,
+      "year": 2023,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2023",
+      "container": "Cognition",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 15,
+      "text_id": 223,
+      "bib_type": "journal_article",
+      "doi": "10.1016/0010-0277(90)90031-e",
+      "title": "Constraints on representational change: Evidence from children's drawing",
+      "authors": "Karmiloff-Smith, A",
+      "editors": null,
+      "publisher": null,
+      "year": 1990,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1990",
+      "container": "Cognition",
+      "volume": "34",
+      "issue": "1",
+      "first_page": "57",
+      "last_page": "83",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 16,
+      "text_id": 224,
+      "bib_type": "journal_article",
+      "doi": "10.1111/j.2044-835x.1987.tb01041.x",
+      "title": "Drawings as messages: The effect of a communication game upon production of view-specific drawings",
+      "authors": "Light, P; Mcewen, F",
+      "editors": null,
+      "publisher": null,
+      "year": 1987,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1987",
+      "container": "British Journal of Developmental Psychology",
+      "volume": "5",
+      "issue": "1",
+      "first_page": "53",
+      "last_page": "59",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 17,
+      "text_id": 225,
+      "bib_type": "journal_article",
+      "doi": "10.1038/s41467-023-44529-9",
+      "title": "Parallel developmental changes in children's production and recognition of line drawings of visual concepts",
+      "authors": "Long, B; Fan, J E; Huey, H; Chai, Z; Frank, M C",
+      "editors": null,
+      "publisher": null,
+      "year": 2024,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2024",
+      "container": "Nature Communications",
+      "volume": "15",
+      "issue": "1",
+      "first_page": "1191",
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 18,
+      "text_id": 226,
+      "bib_type": "journal_article",
+      "doi": "10.1037/dev0001600",
+      "title": "Developmental changes in drawing production under different memory demands in a U.S. and Chinese sample",
+      "authors": "Long, B; Wang, Y; Christie, S; Frank, M C; Fan, J E",
+      "editors": null,
+      "publisher": null,
+      "year": 2023,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2023",
+      "container": "Developmental Psychology",
+      "volume": "59",
+      "issue": "10",
+      "first_page": "1784",
+      "last_page": "1793",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 19,
+      "text_id": 227,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Children drawing: Are young children really scribbling?",
+      "authors": "Matthews, J",
+      "editors": null,
+      "publisher": null,
+      "year": 1984,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1984",
+      "container": "Early Child Development and Care",
+      "volume": "18",
+      "issue": null,
+      "first_page": "1",
+      "last_page": "39",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 20,
+      "text_id": 228,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "The representation of events and objects in the drawings of young children from Singapore and London: Implications for the curriculum",
+      "authors": "Matthews, J",
+      "editors": null,
+      "publisher": null,
+      "year": 1998,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1998",
+      "container": "Early Years",
+      "volume": "19",
+      "issue": null,
+      "first_page": "90",
+      "last_page": "109",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 21,
+      "text_id": 229,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Draw yourself: How culture influences drawings by children between the ages of two and fifteen",
+      "authors": "Restoy, S; Martinet, L; Sueur, C; Pelé, M",
+      "editors": null,
+      "publisher": null,
+      "year": 2022,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2022",
+      "container": "Frontiers in Psychology",
+      "volume": "13",
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 22,
+      "text_id": 230,
+      "bib_type": "journal_article",
+      "doi": "10.1037/dev0001623",
+      "title": "A unified approach to demographic data collection for research with young children across diverse cultures",
+      "authors": "Singh, L; Barokova, M D; Baumgartner, H A; Lopera-Perez, D C; Omane, P O; Sheskin, M; Frank, M C",
+      "editors": null,
+      "publisher": null,
+      "year": 2024,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2024",
+      "container": "Developmental Psychology",
+      "volume": "60",
+      "issue": "2",
+      "first_page": "211",
+      "last_page": "227",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 23,
+      "text_id": 231,
+      "bib_type": "journal_article",
+      "doi": "10.1111/j.2044-835x.1992.tb00560.x",
+      "title": "Drawing to differentiate: Flexibility in young children's human figure drawings",
+      "authors": "Sitton, R; Light, P",
+      "editors": null,
+      "publisher": null,
+      "year": 1992,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "1992",
+      "container": "British Journal of Developmental Psychology",
+      "volume": "10",
+      "issue": "1",
+      "first_page": "25",
+      "last_page": "33",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 24,
+      "text_id": 232,
+      "bib_type": "journal_article",
+      "doi": "10.1037/a0029483",
+      "title": "The role of symbol-based experience in early learning and transfer from pictures: Evidence from Tanzania",
+      "authors": "Walker, C M; Walker, L B; Ganea, P A",
+      "editors": null,
+      "publisher": null,
+      "year": 2013,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2013",
+      "container": "Developmental Psychology",
+      "volume": "49",
+      "issue": "7",
+      "first_page": "1315",
+      "last_page": "1324",
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 25,
+      "text_id": 233,
+      "bib_type": "journal_article",
+      "doi": "10.1186/s12939-022-01652-1",
+      "title": "Comparison of household socioeconomic status classification methods and effects on risk estimation: Lessons from a natural experimental study, kisumu, western kenya",
+      "authors": "Were, V; Foley, L; Turner-Moss, E; Mogo, E; Wadende, P; Musuva, R; Obonyo, C",
+      "editors": null,
+      "publisher": null,
+      "year": 2022,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2022",
+      "container": "International Journal for Equity in Health",
+      "volume": "21",
+      "issue": null,
+      "first_page": "47",
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 26,
+      "text_id": 234,
+      "bib_type": "journal_article",
+      "doi": "10.1037/dev0002050",
+      "title": "Investigating the validity of picture-based assessments across cultures and contexts: Evidence from young children in Kenya and the United States",
+      "authors": "Zhu, R; Kilonzo, T N; Engelmann, J M; Gopnik, A",
+      "editors": null,
+      "publisher": null,
+      "year": 2025,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2025",
+      "container": "Developmental Psychology",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 27,
+      "text_id": 235,
+      "bib_type": "journal_article",
+      "doi": "10.1111/tops.70034",
+      "title": "Cross-contextual variability in children's early understanding of visual media",
+      "authors": "Children, 's Production Of Line Drawings; Zhu, R; Kilonzo, T N; Zhu, L Z; Fan, J E; Frank, M C",
+      "editors": null,
+      "publisher": null,
+      "year": 2026,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2026",
+      "container": "Topics in Cognitive Science",
+      "volume": "18",
+      "issue": null,
+      "first_page": "70034",
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 28,
+      "text_id": 236,
+      "bib_type": "journal_article",
+      "doi": null,
+      "title": "Measuring U.S. and Kenyan children's vocabularies using object, photograph, cartoon, and line drawing stimuli",
+      "authors": "Zhu, R; Martinez-Krams, M; Arieda, J O; Kilonzo, T N; Fan, J E; Frank, M C",
+      "editors": null,
+      "publisher": null,
+      "year": 2026,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2026",
+      "container": "PsyArxiv",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 29,
+      "text_id": 237,
+      "bib_type": "book",
+      "doi": "10.1111/desc.13579",
+      "title": "The development of picture comprehension across early environments: Evidence from urban and rural toddlers in western Kenya",
+      "authors": "Zhu, R; Pitchik, H O; Kilonzo, T N; Engelmann, J; Fernald, L C; Gopnik, A",
+      "editors": null,
+      "publisher": null,
+      "year": 2025,
+      "year_suffix": null,
+      "date": null,
+      "published_date": "2025",
+      "container": null,
+      "volume": "28",
+      "issue": null,
+      "first_page": "13579",
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    },
+    {
+      "bib_id": 30,
+      "text_id": 238,
+      "bib_type": "book",
+      "doi": null,
+      "title": "For full regression results, see Table 2. Moreover, we compared the full drawing experience model to two simpler models. The full drawing experience model was a linear regression fit to drawing recognizability scores, including effects of child age and drawing frequency and the interaction between the two, with covariates for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education. The first simpler model, without a child age and drawing frequency interaction term, was a linear regression fit to drawing recognizability scores, including effects of child age and drawing frequency, with covariates for tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education. The second simpler model, which did not include drawing frequency at all, was a linear regression fit to drawing recognizability scores, including effects of child age, tracing ability, frequency of child-directed speech, frequency of play, number of toys in the home, and maternal education. The full model did not fit the data better than either the first simpler model",
+      "authors": null,
+      "editors": null,
+      "publisher": null,
+      "year": null,
+      "year_suffix": null,
+      "date": null,
+      "published_date": null,
+      "container": null,
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "edition": null,
+      "version": null,
+      "url": null,
+      "is_in_press": false,
+      "arxiv": null,
+      "pmid": null,
+      "series": null,
+      "access_date": null,
+      "note": null
+    }
+  ],
+  "xref": [
+    {
+      "xref_id": 1,
+      "target_id": 10,
+      "xref_type": "bib",
+      "contents": "(Fan, Bainbridge, Chamberlain, & Wammes, 2023)",
+      "text_id": 3,
+      "start": 63,
+      "end": 109
+    },
+    {
+      "xref_id": 2,
+      "target_id": 15,
+      "xref_type": "bib",
+      "contents": "(Karmiloff-Smith, 1990;",
+      "text_id": 3,
+      "start": 154,
+      "end": 177
+    },
+    {
+      "xref_id": 3,
+      "target_id": 23,
+      "xref_type": "bib",
+      "contents": "Sitton & Light, 1992)",
+      "text_id": 3,
+      "start": 178,
+      "end": 199
+    },
+    {
+      "xref_id": 4,
+      "target_id": 13,
+      "xref_type": "bib",
+      "contents": "(Hoffmann et al., 2018)",
+      "text_id": 3,
+      "start": 214,
+      "end": 237
+    },
+    {
+      "xref_id": 5,
+      "target_id": 6,
+      "xref_type": "bib",
+      "contents": "(Callaghan, 1999)",
+      "text_id": 5,
+      "start": 44,
+      "end": 61
+    },
+    {
+      "xref_id": 6,
+      "target_id": 17,
+      "xref_type": "bib",
+      "contents": "(Long et al., 2024;",
+      "text_id": 5,
+      "start": 250,
+      "end": 269
+    },
+    {
+      "xref_id": 7,
+      "target_id": 19,
+      "xref_type": "bib",
+      "contents": "Matthews, 1984;",
+      "text_id": 5,
+      "start": 270,
+      "end": 285
+    },
+    {
+      "xref_id": 8,
+      "target_id": 20,
+      "xref_type": "bib",
+      "contents": "1998",
+      "text_id": 5,
+      "start": 286,
+      "end": 290
+    },
+    {
+      "xref_id": 9,
+      "target_id": 6,
+      "xref_type": "bib",
+      "contents": "(Callaghan, 1999;",
+      "text_id": 6,
+      "start": 105,
+      "end": 122
+    },
+    {
+      "xref_id": 10,
+      "target_id": 17,
+      "xref_type": "bib",
+      "contents": "Long, Fan, Huey, Chai, & Frank, 2024;",
+      "text_id": 6,
+      "start": 123,
+      "end": 160
+    },
+    {
+      "xref_id": 11,
+      "target_id": 19,
+      "xref_type": "bib",
+      "contents": "Matthews, 1984)",
+      "text_id": 6,
+      "start": 161,
+      "end": 176
+    },
+    {
+      "xref_id": 12,
+      "target_id": 2,
+      "xref_type": "bib",
+      "contents": "(Barrett & Light, 1976;",
+      "text_id": 7,
+      "start": 327,
+      "end": 350
+    },
+    {
+      "xref_id": 13,
+      "target_id": 5,
+      "xref_type": "bib",
+      "contents": "Bremner & Moore, 1984;",
+      "text_id": 7,
+      "start": 351,
+      "end": 373
+    },
+    {
+      "xref_id": 14,
+      "target_id": 11,
+      "xref_type": "bib",
+      "contents": "Freeman & Janikoun, 1972)",
+      "text_id": 7,
+      "start": 374,
+      "end": 399
+    },
+    {
+      "xref_id": 15,
+      "target_id": 12,
+      "xref_type": "bib",
+      "contents": "(Hawkins et al., 2023;",
+      "text_id": 8,
+      "start": 137,
+      "end": 159
+    },
+    {
+      "xref_id": 16,
+      "target_id": 14,
+      "xref_type": "bib",
+      "contents": "Huey et al., 2023)",
+      "text_id": 8,
+      "start": 160,
+      "end": 178
+    },
+    {
+      "xref_id": 17,
+      "target_id": 16,
+      "xref_type": "bib",
+      "contents": "(Light & McEwen, 1987;",
+      "text_id": 8,
+      "start": 305,
+      "end": 327
+    },
+    {
+      "xref_id": 18,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "",
+      "text_id": 8,
+      "start": null,
+      "end": null
+    },
+    {
+      "xref_id": 19,
+      "target_id": 23,
+      "xref_type": "bib",
+      "contents": "Sitton & Light, 1992)",
+      "text_id": 8,
+      "start": 367,
+      "end": 388
+    },
+    {
+      "xref_id": 20,
+      "target_id": 18,
+      "xref_type": "bib",
+      "contents": "(Long, Wang, Christie, Frank, & Fan, 2023)",
+      "text_id": 10,
+      "start": 172,
+      "end": 214
+    },
+    {
+      "xref_id": 21,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "(Zhu, Kilonzo, Zhu, Fan, & Frank, 2026)",
+      "text_id": 15,
+      "start": 207,
+      "end": 246
+    },
+    {
+      "xref_id": 22,
+      "target_id": 24,
+      "xref_type": "bib",
+      "contents": "(Walker, Walker, & Ganea, 2013;",
+      "text_id": 16,
+      "start": 137,
+      "end": 168
+    },
+    {
+      "xref_id": 23,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "Zhu, Kilonzo, Engelmann, & Gopnik, 2025)",
+      "text_id": 16,
+      "start": 169,
+      "end": 209
+    },
+    {
+      "xref_id": 24,
+      "target_id": 4,
+      "xref_type": "bib",
+      "contents": "(Bova et al., 2007)",
+      "text_id": 23,
+      "start": 278,
+      "end": 297
+    },
+    {
+      "xref_id": 25,
+      "target_id": 25,
+      "xref_type": "bib",
+      "contents": "(Were et al., 2022)",
+      "text_id": 26,
+      "start": 208,
+      "end": 227
+    },
+    {
+      "xref_id": 26,
+      "target_id": 29,
+      "xref_type": "bib",
+      "contents": "(Zhu, Pitchik, et al., 2025;",
+      "text_id": 27,
+      "start": 102,
+      "end": 130
+    },
+    {
+      "xref_id": 27,
+      "target_id": 28,
+      "xref_type": "bib",
+      "contents": "Zhu, Kilonzo, et al., 2026)",
+      "text_id": 27,
+      "start": 131,
+      "end": 158
+    },
+    {
+      "xref_id": 28,
+      "target_id": 28,
+      "xref_type": "bib",
+      "contents": "(Zhu, Martinez-Krams, Arieda, Kilonzo, Fan, & Frank, 2026)",
+      "text_id": 27,
+      "start": 355,
+      "end": 413
+    },
+    {
+      "xref_id": 29,
+      "target_id": 28,
+      "xref_type": "bib",
+      "contents": "(Zhu, Martinez-Krams, et al., 2026)",
+      "text_id": 28,
+      "start": 435,
+      "end": 470
+    },
+    {
+      "xref_id": 30,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "(Zhu, Kilonzo, et al., 2025)",
+      "text_id": 31,
+      "start": 178,
+      "end": 206
+    },
+    {
+      "xref_id": 31,
+      "target_id": 3,
+      "xref_type": "bib",
+      "contents": "(Bohn, Fong, Pope-Caldwell, Stengelin, & Haun, 2024;",
+      "text_id": 42,
+      "start": 196,
+      "end": 248
+    },
+    {
+      "xref_id": 32,
+      "target_id": 8,
+      "xref_type": "bib",
+      "contents": "Draper et al., 2022)",
+      "text_id": 42,
+      "start": 249,
+      "end": 269
+    },
+    {
+      "xref_id": 33,
+      "target_id": 2,
+      "xref_type": "figure",
+      "contents": "1",
+      "text_id": 50,
+      "start": 209,
+      "end": 210
+    },
+    {
+      "xref_id": 34,
+      "target_id": 3,
+      "xref_type": "figure",
+      "contents": "2",
+      "text_id": 51,
+      "start": null,
+      "end": null
+    },
+    {
+      "xref_id": 35,
+      "target_id": 18,
+      "xref_type": "bib",
+      "contents": "(Long et al., 2023)",
+      "text_id": 52,
+      "start": 110,
+      "end": 129
+    },
+    {
+      "xref_id": 36,
+      "target_id": 29,
+      "xref_type": "bib",
+      "contents": "(Zhu, Pitchik, et al., 2025;",
+      "text_id": 55,
+      "start": 96,
+      "end": 124
+    },
+    {
+      "xref_id": 37,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "Zhu, Kilonzo, Engelmann, et al., 2025)",
+      "text_id": 55,
+      "start": 125,
+      "end": 163
+    },
+    {
+      "xref_id": 38,
+      "target_id": 22,
+      "xref_type": "bib",
+      "contents": "(Singh et al., 2024)",
+      "text_id": 55,
+      "start": 248,
+      "end": 268
+    },
+    {
+      "xref_id": 39,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "(Zhu, Kilonzo, et al., 2025;",
+      "text_id": 56,
+      "start": 216,
+      "end": 244
+    },
+    {
+      "xref_id": 40,
+      "target_id": 29,
+      "xref_type": "bib",
+      "contents": "Zhu, Pitchik et al., 2025)",
+      "text_id": 56,
+      "start": 245,
+      "end": 271
+    },
+    {
+      "xref_id": 41,
+      "target_id": 1,
+      "xref_type": "bib",
+      "contents": "(Antonoplis, 2023)",
+      "text_id": 56,
+      "start": 335,
+      "end": 353
+    },
+    {
+      "xref_id": 42,
+      "target_id": 18,
+      "xref_type": "bib",
+      "contents": "(Long et al., 2023)",
+      "text_id": 71,
+      "start": 72,
+      "end": 91
+    },
+    {
+      "xref_id": 43,
+      "target_id": 4,
+      "xref_type": "figure",
+      "contents": "3",
+      "text_id": 92,
+      "start": null,
+      "end": null
+    },
+    {
+      "xref_id": 44,
+      "target_id": 5,
+      "xref_type": "figure",
+      "contents": "4",
+      "text_id": 93,
+      "start": 117,
+      "end": 118
+    },
+    {
+      "xref_id": 45,
+      "target_id": null,
+      "xref_type": "figure",
+      "contents": "5",
+      "text_id": 97,
+      "start": null,
+      "end": null
+    },
+    {
+      "xref_id": 46,
+      "target_id": null,
+      "xref_type": "table",
+      "contents": "1",
+      "text_id": 99,
+      "start": 39,
+      "end": 40
+    },
+    {
+      "xref_id": 47,
+      "target_id": null,
+      "xref_type": "figure",
+      "contents": "5",
+      "text_id": 115,
+      "start": 7,
+      "end": 8
+    },
+    {
+      "xref_id": 48,
+      "target_id": 18,
+      "xref_type": "bib",
+      "contents": "(Long et al., 2023)",
+      "text_id": 133,
+      "start": 325,
+      "end": 344
+    },
+    {
+      "xref_id": 49,
+      "target_id": 3,
+      "xref_type": "bib",
+      "contents": "(Bohn et al., 2024)",
+      "text_id": 137,
+      "start": 309,
+      "end": 328
+    },
+    {
+      "xref_id": 50,
+      "target_id": 18,
+      "xref_type": "bib",
+      "contents": "(Long et al., 2023)",
+      "text_id": 146,
+      "start": 109,
+      "end": 128
+    },
+    {
+      "xref_id": 51,
+      "target_id": 7,
+      "xref_type": "bib",
+      "contents": "(Cohn, 2014;",
+      "text_id": 146,
+      "start": 193,
+      "end": 205
+    },
+    {
+      "xref_id": 52,
+      "target_id": 9,
+      "xref_type": "bib",
+      "contents": "Du et al., 2026;",
+      "text_id": 146,
+      "start": 206,
+      "end": 222
+    },
+    {
+      "xref_id": 53,
+      "target_id": 21,
+      "xref_type": "bib",
+      "contents": "Restoy et al., 2022)",
+      "text_id": 146,
+      "start": 223,
+      "end": 243
+    },
+    {
+      "xref_id": 54,
+      "target_id": 5,
+      "xref_type": "figure",
+      "contents": "4",
+      "text_id": 148,
+      "start": 173,
+      "end": 174
+    },
+    {
+      "xref_id": 55,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "(Frank et al., 2024)",
+      "text_id": 150,
+      "start": 360,
+      "end": 380
+    },
+    {
+      "xref_id": 56,
+      "target_id": 18,
+      "xref_type": "bib",
+      "contents": "(Long et al., 2023)",
+      "text_id": 156,
+      "start": 176,
+      "end": 195
+    },
+    {
+      "xref_id": 57,
+      "target_id": 28,
+      "xref_type": "bib",
+      "contents": "(Zhu et al., 2026)",
+      "text_id": 158,
+      "start": 369,
+      "end": 387
+    },
+    {
+      "xref_id": 58,
+      "target_id": null,
+      "xref_type": "figure",
+      "contents": "4",
+      "text_id": 196,
+      "start": 117,
+      "end": 118
+    }
+  ],
+  "figure": [
+    {
+      "figure_id": 1,
+      "label": null,
+      "section_id": null,
+      "text_id": 239,
+      "image": null,
+      "caption": "CHILDREN . Preregistration, materials, deidentified data, and analysis scripts are publicly available in an OSF repository (https://osf.io/wbmze).Participants.A preregistered sample of 120 4-to 9-year-olds (M = 6.96 years, SD = 1.70 years, range = 4.01 -9.89 years, 58 girls, 62 boys, 20 children in each 1-year age bin) growing up in Kisumu, Kenya participated. All children in the sample, except for one 4-year-old, were already attending daycare or school. Researchers tested three additional 5-year-olds, whose data was excluded due to experimenter error (two children) and a failure to comply with the instructions (one child who only wrote alphabet letters, rather than drawing).Children were recruited from a local database maintained by a local non-profit organization, the Safe Water and AIDS Project (SWAP), and participated in the experiment in a quiet room at the SWAP office. The experiment was approved by a U.S. university's Committee for the Protection of Human Subjects, as well as by the Kenya Medical Research Institute (KEMRI), the National Commission for Science, Technology, and Innovation (NACOSTI), and the local Kisumu County government. All parents of child participants provided informed consent. All data were collected in August and September 2024.",
+      "page_number": null
+    },
+    {
+      "figure_id": 2,
+      "label": "1",
+      "section_id": null,
+      "text_id": 240,
+      "image": null,
+      "caption": "Figure 1. Tracing examples across age groups. Each row shows all five tracings from an",
+      "page_number": 10
+    },
+    {
+      "figure_id": 3,
+      "label": "2",
+      "section_id": null,
+      "text_id": 241,
+      "image": null,
+      "caption": "Figure 2. Drawing examples across age groups. Each row shows all twelve drawings from an",
+      "page_number": 11
+    },
+    {
+      "figure_id": 4,
+      "label": "3",
+      "section_id": null,
+      "text_id": 242,
+      "image": null,
+      "caption": "Figure 3. Drawing recognizability increases with age, collapsing across categories. Error bars",
+      "page_number": 15
+    },
+    {
+      "figure_id": 5,
+      "label": "4",
+      "section_id": null,
+      "text_id": 243,
+      "image": null,
+      "caption": "Figure 4. Drawing recognizability increases with age, across all categories, listed in descending",
+      "page_number": 16
+    },
+    {
+      "figure_id": 6,
+      "label": null,
+      "section_id": null,
+      "text_id": null,
+      "image": null,
+      "caption": null,
+      "page_number": 19
+    },
+    {
+      "figure_id": 7,
+      "label": null,
+      "section_id": null,
+      "text_id": null,
+      "image": null,
+      "caption": null,
+      "page_number": 37
+    },
+    {
+      "figure_id": 8,
+      "label": null,
+      "section_id": null,
+      "text_id": null,
+      "image": null,
+      "caption": null,
+      "page_number": 38
+    },
+    {
+      "figure_id": 9,
+      "label": null,
+      "section_id": null,
+      "text_id": 244,
+      "image": null,
+      "caption": "( 𝑏 = 0.04, 95% CI [0.02,0.06], 𝑡(111) = 3.73, 𝑝 < .001) and tracing ability (𝑏 = 0.14, 95% CI [0.09,0.19], 𝑡(111) = 5.53, 𝑝 < .001), and an interaction between tracing ability and age (𝑏 = -0.02, 95% CI [-0.04,0.00], 𝑡(111) = -2.30, 𝑝 = .023), such that the positive relation between tracing ability and drawing recognizability was stronger for younger children. All other variables were not significant (p > .41).",
+      "page_number": null
+    }
+  ],
+  "table": [
+    {
+      "table_id": 1,
+      "label": "1",
+      "section_id": null,
+      "text_id": 245,
+      "html": null,
+      "contents": [
+        ["Term", "Estimate", "Standard Error", "Z Value", "P Value"],
+        ["Intercept", "0.627", "0.011", "55.612", "< 0.001"],
+        ["Drawing Frequency", "0.011", "0.013", "0.823", "0.412"],
+        ["Age", "0.046", "0.011", "4.214", "< 0.001"],
+        ["Tracing Ability", "0.169", "0.023", "7.472", "< 0.001"],
+        ["Talk Frequency", "-0.004", "0.017", "-0.244", "0.807"],
+        ["Play Frequency", "0.014", "0.012", "1.221", "0.225"],
+        ["Number of Toys", "0.000", "0.002", "0.050", "0.960"],
+        ["Maternal Education", "0.003", "0.007", "0.375", "0.708"],
+        ["Drawing Frequency x Age", "-0.020", "0.008", "-2.692", "0.008"],
+        ["To examine whether other home environment variables may relate to children's drawing", "To examine whether other home environment variables may relate to children's drawing", "To examine whether other home environment variables may relate to children's drawing", "To examine whether other home environment variables may relate to children's drawing", "To examine whether other home environment variables may relate to children's drawing"],
+        ["production, we conducted an exploratory factor analysis of key caregiver questionnaire items (see", "production, we conducted an exploratory factor analysis of key caregiver questionnaire items (see", "production, we conducted an exploratory factor analysis of key caregiver questionnaire items (see", "production, we conducted an exploratory factor analysis of key caregiver questionnaire items (see", "production, we conducted an exploratory factor analysis of key caregiver questionnaire items (see"],
+        ["Appendix A for items in the factor analysis, and the OSF repository for the full list of items). A", "Appendix A for items in the factor analysis, and the OSF repository for the full list of items). A", "Appendix A for items in the factor analysis, and the OSF repository for the full list of items). A", "Appendix A for items in the factor analysis, and the OSF repository for the full list of items). A", "Appendix A for items in the factor analysis, and the OSF repository for the full list of items). A"],
+        ["scree plot suggested retaining one factor that aggregated four questionnaire items measuring", "scree plot suggested retaining one factor that aggregated four questionnaire items measuring", "scree plot suggested retaining one factor that aggregated four questionnaire items measuring", "scree plot suggested retaining one factor that aggregated four questionnaire items measuring", "scree plot suggested retaining one factor that aggregated four questionnaire items measuring"]
+      ],
+      "caption": "Table 1 Model coefficients of a linear regression predicting children's average drawing recognizabilityscores, where recognizability ratings are provided by U.S. adults.",
+      "page_number": null
+    },
+    {
+      "table_id": 2,
+      "label": "2",
+      "section_id": null,
+      "text_id": 246,
+      "html": null,
+      "contents": [
+        ["Term", "Estimate", "Standard Error", "Z Value", "P Value"],
+        ["Intercept", "0.566", "0.010", "54.562", "< 0.001"],
+        ["Drawing Frequency", "0.011", "0.012", "0.935", "0.352"],
+        ["Age", "0.031", "0.010", "3.084", "0.003"],
+        ["Tracing Ability", "0.172", "0.021", "8.293", "< 0.001"],
+        ["Talk Frequency", "0.010", "0.015", "0.638", "0.524"],
+        ["Play Frequency", "0.010", "0.011", "0.895", "0.373"],
+        ["Number of Toys", "0.001", "0.001", "0.549", "0.584"],
+        ["Maternal Education", "0.000", "0.006", "0.072", "0.943"],
+        ["Drawing Frequency x Age", "-0.013", "0.007", "-1.931", "0.056"],
+        ["Similar to the U.S. adult recognizability results, we found that a drawing experience", "Similar to the U.S. adult recognizability results, we found that a drawing experience", "Similar to the U.S. adult recognizability results, we found that a drawing experience", "Similar to the U.S. adult recognizability results, we found that a drawing experience", "Similar to the U.S. adult recognizability results, we found that a drawing experience"],
+        ["model -specifically, a linear regression fit to Kenyan adult drawing recognizability scores", "model -specifically, a linear regression fit to Kenyan adult drawing recognizability scores", "model -specifically, a linear regression fit to Kenyan adult drawing recognizability scores", "model -specifically, a linear regression fit to Kenyan adult drawing recognizability scores", "model -specifically, a linear regression fit to Kenyan adult drawing recognizability scores"],
+        ["(correctly or incorrectly identified) including fixed effects for child age and drawing experience", "(correctly or incorrectly identified) including fixed effects for child age and drawing experience", "(correctly or incorrectly identified) including fixed effects for child age and drawing experience", "(correctly or incorrectly identified) including fixed effects for child age and drawing experience", "(correctly or incorrectly identified) including fixed effects for child age and drawing experience"],
+        ["and the interaction between the two -better fit the data than an aggregated factor model -", "and the interaction between the two -better fit the data than an aggregated factor model -", "and the interaction between the two -better fit the data than an aggregated factor model -", "and the interaction between the two -better fit the data than an aggregated factor model -", "and the interaction between the two -better fit the data than an aggregated factor model -"]
+      ],
+      "caption": "Table 2 Model coefficients of a linear regression predicting children's average drawing recognizabilityscores, where recognizability ratings are provided by Kenyan adults.",
+      "page_number": null
+    }
+  ],
+  "footnote": [],
+  "eq": [
+    {
+      "eq_id": 1,
+      "text_id": 98,
+      "start": null,
+      "end": null,
+      "grp_id": 1,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": ">",
+      "rhs": ".22"
+    },
+    {
+      "eq_id": 2,
+      "text_id": 104,
+      "start": null,
+      "end": null,
+      "grp_id": 2,
+      "verbatim": null,
+      "lhs": "R-squared",
+      "df": null,
+      "comp": "=",
+      "rhs": ".74"
+    },
+    {
+      "eq_id": 3,
+      "text_id": 104,
+      "start": null,
+      "end": null,
+      "grp_id": 2,
+      "verbatim": null,
+      "lhs": "F",
+      "df": "1, 111",
+      "comp": "=",
+      "rhs": "7.25"
+    },
+    {
+      "eq_id": 4,
+      "text_id": 104,
+      "start": null,
+      "end": null,
+      "grp_id": 2,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".01"
+    },
+    {
+      "eq_id": 5,
+      "text_id": 104,
+      "start": null,
+      "end": null,
+      "grp_id": 2,
+      "verbatim": null,
+      "lhs": "R-squared",
+      "df": null,
+      "comp": "=",
+      "rhs": ".74"
+    },
+    {
+      "eq_id": 6,
+      "text_id": 104,
+      "start": null,
+      "end": null,
+      "grp_id": 2,
+      "verbatim": null,
+      "lhs": "F",
+      "df": "2, 111",
+      "comp": "=",
+      "rhs": "3.98"
+    },
+    {
+      "eq_id": 7,
+      "text_id": 104,
+      "start": null,
+      "end": null,
+      "grp_id": 2,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".02"
+    },
+    {
+      "eq_id": 8,
+      "text_id": 109,
+      "start": null,
+      "end": null,
+      "grp_id": 3,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": ">",
+      "rhs": ".40"
+    },
+    {
+      "eq_id": 9,
+      "text_id": 112,
+      "start": null,
+      "end": null,
+      "grp_id": 4,
+      "verbatim": null,
+      "lhs": "p-values",
+      "df": null,
+      "comp": "<",
+      "rhs": ".001"
+    },
+    {
+      "eq_id": 10,
+      "text_id": 112,
+      "start": null,
+      "end": null,
+      "grp_id": 4,
+      "verbatim": null,
+      "lhs": "pvalues",
+      "df": null,
+      "comp": "<",
+      "rhs": ".001"
+    },
+    {
+      "eq_id": 11,
+      "text_id": 113,
+      "start": null,
+      "end": null,
+      "grp_id": 5,
+      "verbatim": null,
+      "lhs": "p-values",
+      "df": null,
+      "comp": ">",
+      "rhs": ".33"
+    },
+    {
+      "eq_id": 12,
+      "text_id": 117,
+      "start": null,
+      "end": null,
+      "grp_id": 6,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".008"
+    },
+    {
+      "eq_id": 13,
+      "text_id": 117,
+      "start": null,
+      "end": null,
+      "grp_id": 6,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".056"
+    },
+    {
+      "eq_id": 14,
+      "text_id": 122,
+      "start": null,
+      "end": null,
+      "grp_id": 7,
+      "verbatim": null,
+      "lhs": "RMSEA",
+      "df": null,
+      "comp": "=",
+      "rhs": ".090"
+    },
+    {
+      "eq_id": 15,
+      "text_id": 123,
+      "start": null,
+      "end": null,
+      "grp_id": 8,
+      "verbatim": null,
+      "lhs": "AIC",
+      "df": null,
+      "comp": "=",
+      "rhs": "-110.02"
+    },
+    {
+      "eq_id": 16,
+      "text_id": 123,
+      "start": null,
+      "end": null,
+      "grp_id": 8,
+      "verbatim": null,
+      "lhs": "AIC",
+      "df": null,
+      "comp": "=",
+      "rhs": "-5.19"
+    },
+    {
+      "eq_id": 17,
+      "text_id": 124,
+      "start": null,
+      "end": null,
+      "grp_id": 9,
+      "verbatim": null,
+      "lhs": "s",
+      "df": null,
+      "comp": ">",
+      "rhs": ".38"
+    },
+    {
+      "eq_id": 18,
+      "text_id": 202,
+      "start": null,
+      "end": null,
+      "grp_id": 10,
+      "verbatim": null,
+      "lhs": "p-values",
+      "df": null,
+      "comp": "<",
+      "rhs": ".004"
+    },
+    {
+      "eq_id": 19,
+      "text_id": 202,
+      "start": null,
+      "end": null,
+      "grp_id": 10,
+      "verbatim": null,
+      "lhs": "pvalues",
+      "df": null,
+      "comp": "<",
+      "rhs": ".001"
+    },
+    {
+      "eq_id": 20,
+      "text_id": 203,
+      "start": null,
+      "end": null,
+      "grp_id": 11,
+      "verbatim": null,
+      "lhs": "p-values",
+      "df": null,
+      "comp": ">",
+      "rhs": ".30"
+    },
+    {
+      "eq_id": 21,
+      "text_id": 239,
+      "start": null,
+      "end": null,
+      "grp_id": 12,
+      "verbatim": null,
+      "lhs": "M",
+      "df": null,
+      "comp": "=",
+      "rhs": "6.96"
+    },
+    {
+      "eq_id": 22,
+      "text_id": 239,
+      "start": null,
+      "end": null,
+      "grp_id": 12,
+      "verbatim": null,
+      "lhs": "SD",
+      "df": null,
+      "comp": "=",
+      "rhs": "1.70"
+    },
+    {
+      "eq_id": 23,
+      "text_id": 239,
+      "start": null,
+      "end": null,
+      "grp_id": 12,
+      "verbatim": null,
+      "lhs": "range",
+      "df": null,
+      "comp": "=",
+      "rhs": "4.01"
+    },
+    {
+      "eq_id": 24,
+      "text_id": 244,
+      "start": null,
+      "end": null,
+      "grp_id": 13,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": ">",
+      "rhs": ".41"
+    }
+  ],
+  "metadata_match": [],
+  "affiliation_match": [],
+  "funding_match": [],
+  "bib_match": [],
+  "extraction": {
+    "producer": {
+      "name": "grobid",
+      "version": "0.9.1",
+      "build_sha": null
+    },
+    "converter": {
+      "name": "metacheck",
+      "version": "0.5.2.3",
+      "build_sha": null
+    },
+    "completed_at": "2026-12-08T15:30:00Z",
+    "ocr": null,
+    "llm": null,
+    "warnings": [
+      {
+        "code": "METACHECK_SOURCE_IS_TEI",
+        "message": "The PDF Grobid read was not found next to the TEI file, so source is the TEI file."
+      },
+      {
+        "code": "METACHECK_FLOAT_SECTION_UNKNOWN",
+        "message": "Grobid lists figures and tables after the body, so the section each is printed in is unknown: their section_id is null."
+      }
+    ]
+  }
+}

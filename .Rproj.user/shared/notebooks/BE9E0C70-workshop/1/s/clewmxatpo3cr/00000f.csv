@@ -1,0 +1,2 @@
+"0","download.file(""https://github.com/Lakens/stroop_effect_paper_bad/archive/refs/heads/main.zip"","
+"0","              destfile = ""bad_repo.zip"", mode = ""wb"", quiet = TRUE)"

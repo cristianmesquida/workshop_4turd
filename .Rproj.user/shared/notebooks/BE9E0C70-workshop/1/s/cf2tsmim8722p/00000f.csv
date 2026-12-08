@@ -1,0 +1,4 @@
+"0","res_repo <- module_run(paper, ""repo_check"")"
+"0",""
+"0","res_repo"
+"1","Repository Check: We found no links to repositories on the Open Science Framework, Github, ResearchBox, DSpace, Zenodo, Dataverse, Figshare, Dryad, ReShare, 4TU.ResearchData, Mendeley Data, DataONE, or LDbase."

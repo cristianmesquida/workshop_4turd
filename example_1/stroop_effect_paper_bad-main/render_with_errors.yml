@@ -1,0 +1,4 @@
+# Lets `quarto render analysis.qmd --metadata-file render_with_errors.yml`
+# continue past the errors the code in analysis.qmd stops with on purpose.
+execute:
+  error: true

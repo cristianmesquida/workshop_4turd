@@ -1,0 +1,463 @@
+{
+  "paper_id": "input",
+  "schema_version": "12.0",
+  "source": {
+    "file_name": "input.xml",
+    "sha256": "b32c438614d9c6aeaeeb8bec835bcce803ef5e6f4c82a94b02690b34416a4085",
+    "input_format": "tei"
+  },
+  "metadata": {
+    "title": "Stroop Effect Study",
+    "abstract": "Students in an introductory psychology course completed an online Stroop task, naming the font colors of words in congruent and incongruent trials. Being in the incongruent condition caused slower reaction times.",
+    "keywords": [],
+    "doi": null,
+    "pmid": null,
+    "pmcid": null,
+    "arxiv": null,
+    "language": null,
+    "paper_type": null,
+    "oecd_l1": null,
+    "oecd_l2": null,
+    "journal": null,
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "issn": null,
+    "publisher": null,
+    "published": null,
+    "published_date": null,
+    "license": null,
+    "license_url": null,
+    "license_spdx": null,
+    "funding_statement": null,
+    "coi_statement": null,
+    "ethics_statement": null,
+    "data_availability": null
+  },
+  "author": [
+    {
+      "author_id": 1,
+      "given": "Daniël",
+      "family": "Lakens",
+      "suffix": null,
+      "literal": null,
+      "email": "d.lakens@tue.nl",
+      "corresponding": false,
+      "orcid": null,
+      "role": [],
+      "credit_roles": []
+    }
+  ],
+  "affiliation": [
+    {
+      "affiliation_id": 1,
+      "text": "Industrial Engineering and Innovation Sciences\n\t\t\t\t\t\t\t\tEindhoven University of Technology",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [1]
+    },
+    {
+      "affiliation_id": 2,
+      "text": "Industrial Engineering and Innovation Sciences\n\t\t\t\t\t\t\t\tEindhoven University of Technology\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tDen Dolech 2\n\t\t\t\t\t\t\t\t\t5600 MB\n\t\t\t\t\t\t\t\t\tEindhoven",
+      "institution": null,
+      "department": null,
+      "city": null,
+      "country": null,
+      "author_ids": [1]
+    }
+  ],
+  "funding": [],
+  "text": [
+    {
+      "text": "Students in an introductory psychology course completed an online Stroop task, naming the font colors of words in congruent and incongruent trials.",
+      "text_id": 1,
+      "paragraph_id": 1,
+      "section_id": 1,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Being in the incongruent condition caused slower reaction times.",
+      "text_id": 2,
+      "paragraph_id": 1,
+      "section_id": 1,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Here we analyze a Stroop experiment.",
+      "text_id": 3,
+      "paragraph_id": 2,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Stroop-like interference arises even for the familiar size of objects, so the effect is not limited to color words (Long & Konkle, 2017).",
+      "text_id": 4,
+      "paragraph_id": 2,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Students completed an online Stroop task and named the colors in congruent and incongruent trials.",
+      "text_id": 5,
+      "paragraph_id": 2,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Congruency causes slower reaction times, and this experiment demonstrates that effect.",
+      "text_id": 6,
+      "paragraph_id": 2,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Reaction-time tasks of this kind have also been used to study how the presence of other people affects responding in an emergency (Hortensius et al., 2016).",
+      "text_id": 7,
+      "paragraph_id": 2,
+      "section_id": 2,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The mean reaction time of participants in the Congruent condition (M = 15.1, SD = 4.1) was lower than the mean of participants in the Incongruent condition (M = 23.0, SD = 4.78).",
+      "text_id": 8,
+      "paragraph_id": 4,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Reaction times in the two conditions were correlated, r = 0.37.",
+      "text_id": 9,
+      "paragraph_id": 5,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "A dependent t-test indicated that we could reject the null-hypothesis, t(130) = 18.04, p = .25, Cohen's dz = 0.25.",
+      "text_id": 10,
+      "paragraph_id": 5,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "There was also a marginally significant difference in accuracy between conditions, p = .07.",
+      "text_id": 11,
+      "paragraph_id": 5,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "Accuracy did not differ between congruent and incongruent trials (p = .34), confirming that accuracy was unaffected by congruency.",
+      "text_id": 12,
+      "paragraph_id": 5,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The congruency effect on reaction time was highly significant, p = .000.",
+      "text_id": 13,
+      "paragraph_id": 5,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "The Stroop effect did not differ between the students tested in 2013 and in 2014, t(120.37) = -0.42, p = .673.",
+      "text_id": 14,
+      "paragraph_id": 5,
+      "section_id": 4,
+      "page_number": null,
+      "formatted": null
+    },
+    {
+      "text": "These results confirm the Stroop effect. Data and analysis code are available at https://github.com/Lakens/stroop_effect_paper_bad. Additional data are available upon request. References Hortensius, R., Schutter, D. J. L. G., & Gelder, B. de. (2016). Personal distress, but not sympathy, predicts the negative influence of bystanders on responding to an emergency. Cognitive, Affective, & Behavioral Neuroscience. https://doi.org/10.3758/s13415-014-0326-3 Long, B., & Konkle, T. (2017). A familiar-size Stroop effect in the absence of basic-level recognition. Cognition, 168, 234-242. https://doi.org/10.1016/j.cognition.2017.06.025",
+      "text_id": 15,
+      "paragraph_id": 6,
+      "section_id": null,
+      "page_number": null,
+      "formatted": null
+    }
+  ],
+  "section": [
+    {
+      "section_id": 1,
+      "header": "Abstract",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "abstract"
+    },
+    {
+      "section_id": 2,
+      "header": "Stroop Effect Study",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 3,
+      "header": "Plotting the data",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "intro"
+    },
+    {
+      "section_id": 4,
+      "header": "Results",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "results"
+    },
+    {
+      "section_id": 5,
+      "header": "Discussion",
+      "level": 1,
+      "parent_section_id": null,
+      "section_type": "discussion"
+    }
+  ],
+  "url": [],
+  "bib": [],
+  "xref": [
+    {
+      "xref_id": 1,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "(Long & Konkle, 2017)",
+      "text_id": 4,
+      "start": 115,
+      "end": 136
+    },
+    {
+      "xref_id": 2,
+      "target_id": null,
+      "xref_type": "bib",
+      "contents": "(Hortensius et al., 2016)",
+      "text_id": 7,
+      "start": 130,
+      "end": 155
+    }
+  ],
+  "figure": [
+    {
+      "figure_id": 1,
+      "label": null,
+      "section_id": null,
+      "text_id": 15,
+      "image": null,
+      "caption": "These results confirm the Stroop effect. Data and analysis code are available at https://github.com/Lakens/stroop_effect_paper_bad. Additional data are available upon request. References Hortensius, R., Schutter, D. J. L. G., & Gelder, B. de. (2016). Personal distress, but not sympathy, predicts the negative influence of bystanders on responding to an emergency. Cognitive, Affective, & Behavioral Neuroscience. https://doi.org/10.3758/s13415-014-0326-3 Long, B., & Konkle, T. (2017). A familiar-size Stroop effect in the absence of basic-level recognition. Cognition, 168, 234-242. https://doi.org/10.1016/j.cognition.2017.06.025",
+      "page_number": null
+    },
+    {
+      "figure_id": 2,
+      "label": null,
+      "section_id": null,
+      "text_id": null,
+      "image": null,
+      "caption": null,
+      "page_number": 3
+    }
+  ],
+  "table": [],
+  "footnote": [],
+  "eq": [
+    {
+      "eq_id": 1,
+      "text_id": 8,
+      "start": null,
+      "end": null,
+      "grp_id": 1,
+      "verbatim": null,
+      "lhs": "M",
+      "df": null,
+      "comp": "=",
+      "rhs": "15.1"
+    },
+    {
+      "eq_id": 2,
+      "text_id": 8,
+      "start": null,
+      "end": null,
+      "grp_id": 1,
+      "verbatim": null,
+      "lhs": "SD",
+      "df": null,
+      "comp": "=",
+      "rhs": "4.1"
+    },
+    {
+      "eq_id": 3,
+      "text_id": 8,
+      "start": null,
+      "end": null,
+      "grp_id": 1,
+      "verbatim": null,
+      "lhs": "M",
+      "df": null,
+      "comp": "=",
+      "rhs": "23.0"
+    },
+    {
+      "eq_id": 4,
+      "text_id": 8,
+      "start": null,
+      "end": null,
+      "grp_id": 1,
+      "verbatim": null,
+      "lhs": "SD",
+      "df": null,
+      "comp": "=",
+      "rhs": "4.78"
+    },
+    {
+      "eq_id": 5,
+      "text_id": 9,
+      "start": null,
+      "end": null,
+      "grp_id": 2,
+      "verbatim": null,
+      "lhs": "r",
+      "df": null,
+      "comp": "=",
+      "rhs": "0.37"
+    },
+    {
+      "eq_id": 6,
+      "text_id": 10,
+      "start": null,
+      "end": null,
+      "grp_id": 3,
+      "verbatim": null,
+      "lhs": "t",
+      "df": "130",
+      "comp": "=",
+      "rhs": "18.04"
+    },
+    {
+      "eq_id": 7,
+      "text_id": 10,
+      "start": null,
+      "end": null,
+      "grp_id": 3,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".25"
+    },
+    {
+      "eq_id": 8,
+      "text_id": 10,
+      "start": null,
+      "end": null,
+      "grp_id": 3,
+      "verbatim": null,
+      "lhs": "Cohen's dz",
+      "df": null,
+      "comp": "=",
+      "rhs": "0.25"
+    },
+    {
+      "eq_id": 9,
+      "text_id": 11,
+      "start": null,
+      "end": null,
+      "grp_id": 4,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".07"
+    },
+    {
+      "eq_id": 10,
+      "text_id": 12,
+      "start": null,
+      "end": null,
+      "grp_id": 5,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".34"
+    },
+    {
+      "eq_id": 11,
+      "text_id": 13,
+      "start": null,
+      "end": null,
+      "grp_id": 6,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".000"
+    },
+    {
+      "eq_id": 12,
+      "text_id": 14,
+      "start": null,
+      "end": null,
+      "grp_id": 7,
+      "verbatim": null,
+      "lhs": "t",
+      "df": "120.37",
+      "comp": "=",
+      "rhs": "-0.42"
+    },
+    {
+      "eq_id": 13,
+      "text_id": 14,
+      "start": null,
+      "end": null,
+      "grp_id": 7,
+      "verbatim": null,
+      "lhs": "p",
+      "df": null,
+      "comp": "=",
+      "rhs": ".673"
+    }
+  ],
+  "metadata_match": [],
+  "affiliation_match": [],
+  "funding_match": [],
+  "bib_match": [],
+  "extraction": {
+    "producer": {
+      "name": "grobid",
+      "version": "0.9.1",
+      "build_sha": null
+    },
+    "converter": {
+      "name": "metacheck",
+      "version": "0.5.2.3",
+      "build_sha": null
+    },
+    "completed_at": "2026-12-08T15:54:00Z",
+    "ocr": null,
+    "llm": null,
+    "warnings": [
+      {
+        "code": "METACHECK_SOURCE_IS_TEI",
+        "message": "The PDF Grobid read was not found next to the TEI file, so source is the TEI file."
+      },
+      {
+        "code": "METACHECK_FLOAT_SECTION_UNKNOWN",
+        "message": "Grobid lists figures and tables after the body, so the section each is printed in is unknown: their section_id is null."
+      }
+    ]
+  }
+}

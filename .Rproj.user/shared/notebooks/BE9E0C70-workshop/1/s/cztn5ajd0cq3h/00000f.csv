@@ -1,0 +1,3 @@
+"0","res_code <- module_run(paper, ""code_check"")"
+"0","res_code"
+"1","Code Check: We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files."

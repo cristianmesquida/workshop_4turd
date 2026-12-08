@@ -1,0 +1,6 @@
+"0","res_data <- module_run(paper, ""data_check"")"
+"0","res_data"
+"1","Data Check: 
+-  We classified 80 files: 1 data, 7 code, 14 documentation, 58 materials.
+-  We found 1 tabular data file and extracted 9 columns from 1 of them.
+-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 9 columns; 5 columns have at least one potential issue (1 column with inconsistent category casing; 1 column with no observed values (entirely empty); 1 column with numeric values stored as text; 1 column whose name suggests personal information; 1 column whose values look like personal information; 1 column holding an SPSS ""Select Cases"" filter (analyses may have used only a subset of rows)). We detected demographic columns for Age, Gender."

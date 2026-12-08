@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving
+and Interchange DTD v1.2 20190208//EN" "JATS-archivearticle1.dtd">
+
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.2" article-type="other">
+
+<front>
+
+
+<article-meta>
+
+
+<title-group>
+<article-title>Stroop Effect Study</article-title>
+</title-group>
+
+<contrib-group>
+<contrib contrib-type="author" corresp="yes">
+<name>
+<surname>Lakens</surname>
+<given-names>Daniël</given-names>
+</name>
+<string-name>Daniël Lakens</string-name>
+
+<email>D.Lakens@tue.nl</email>
+<xref ref-type="aff" rid="aff-1">a</xref>
+<xref ref-type="corresp" rid="cor-1">&#x002A;</xref>
+</contrib>
+</contrib-group>
+<aff id="aff-1">
+<institution content-type="dept">Industrial Engineering and Innovation
+Sciences</institution>
+<institution-wrap>
+<institution>Eindhoven University of Technology</institution>
+</institution-wrap>
+<addr-line>Den Dolech 2, 5600 MB</addr-line>
+<city>Eindhoven</city>
+
+
+
+
+
+</aff>
+<author-notes>
+<corresp id="cor-1">D.Lakens@tue.nl</corresp>
+</author-notes>
+
+
+
+
+
+
+
+
+
+<history></history>
+
+
+<abstract>
+Students in an introductory psychology course completed an online Stroop
+task, naming the font colors of words in congruent and incongruent
+trials. Being in the incongruent condition caused slower reaction times.
+</abstract>
+
+
+
+
+</article-meta>
+
+</front>
+
+<body>
+<sec id="introduction">
+  <title>Introduction</title>
+  <p>Here we analyze a Stroop experiment. Stroop-like interference
+  arises even for the familiar size of objects, so the effect is not
+  limited to color words
+  (<xref alt="Long and Konkle 2017" rid="ref-long2017" ref-type="bibr">Long
+  and Konkle 2017</xref>). Students completed an online Stroop task and
+  named the colors in congruent and incongruent trials. Congruency
+  causes slower reaction times, and this experiment demonstrates that
+  effect. Reaction-time tasks of this kind have also been used to study
+  how the presence of other people affects responding in an emergency
+  (<xref alt="Hortensius et al. 2016" rid="ref-hortensius2015" ref-type="bibr">Hortensius
+  et al. 2016</xref>).</p>
+</sec>
+<sec id="plotting-the-data">
+  <title>Plotting the data</title>
+  <graphic mimetype="image" mime-subtype="png" xlink:href="analysis_files/figure-jats/unnamed-chunk-2-1.png" />
+</sec>
+<sec id="results">
+  <title>Results</title>
+  <p>The mean reaction time of participants in the Congruent condition
+  (M = 15.1, SD = 4.1) was lower than the mean of participants in the
+  Incongruent condition (M = 23.0, SD = 4.78). Reaction times in the two
+  conditions were correlated, r = 0.37. A dependent t-test indicated
+  that we could reject the null-hypothesis, t(130) = 18.04, p = .25,
+  Cohen’s dz = 0.25. There was also a marginally significant difference
+  in accuracy between conditions, p = .07. Accuracy did not differ
+  between congruent and incongruent trials (p = .34), confirming that
+  accuracy was unaffected by congruency. The congruency effect on
+  reaction time was highly significant, p = .000. The Stroop effect did
+  not differ between the students tested in 2013 and in 2014, t(120.37)
+  = -0.42, p = .673.</p>
+  <graphic mimetype="image" mime-subtype="png" xlink:href="analysis_files/figure-jats/unnamed-chunk-5-1.png" />
+</sec>
+<sec id="discussion">
+  <title>Discussion</title>
+  <p>These results confirm the Stroop effect. Data and analysis code are
+  available at https://github.com/Lakens/stroop_effect_paper_bad.
+  Additional data are available upon request.</p>
+</sec>
+</body>
+
+<back>
+<ref-list>
+  <title>References</title>
+  <ref id="ref-hortensius2015">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Hortensius</surname><given-names>Ruud</given-names></name>
+        <name><surname>Schutter</surname><given-names>Dennis J. L. G.</given-names></name>
+        <name><surname>Gelder</surname><given-names>Beatrice de</given-names></name>
+      </person-group>
+      <article-title>Personal distress, but not sympathy, predicts the negative influence of bystanders on responding to an emergency</article-title>
+      <source>Cognitive, Affective, &amp; Behavioral Neuroscience</source>
+      <year iso-8601-date="2016">2016</year>
+      <pub-id pub-id-type="doi">10.3758/s13415-014-0326-3</pub-id>
+    </element-citation>
+  </ref>
+  <ref id="ref-long2017">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Long</surname><given-names>Bria</given-names></name>
+        <name><surname>Konkle</surname><given-names>Talia</given-names></name>
+      </person-group>
+      <article-title>A familiar-size Stroop effect in the absence of basic-level recognition</article-title>
+      <source>Cognition</source>
+      <year iso-8601-date="2017">2017</year>
+      <volume>168</volume>
+      <pub-id pub-id-type="doi">10.1016/j.cognition.2017.06.025</pub-id>
+      <fpage>234</fpage>
+      <lpage>242</lpage>
+    </element-citation>
+  </ref>
+</ref-list>
+</back>
+
+
+</article>
