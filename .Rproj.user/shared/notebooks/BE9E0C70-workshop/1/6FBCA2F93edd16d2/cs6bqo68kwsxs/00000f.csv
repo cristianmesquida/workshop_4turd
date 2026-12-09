@@ -1,5 +1,0 @@
-"0","res_repo <- module_run(paper, ""repo_check"")"
-"0","res_repo"
-"1","Repository Check: 
--  We found 80 files in 1 repository.
--  We found 1 README file and 0 repositories without READMEs."

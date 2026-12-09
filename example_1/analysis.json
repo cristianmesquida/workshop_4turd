@@ -3,7 +3,7 @@
   "schema_version": "12.0",
   "source": {
     "file_name": "input.xml",
-    "sha256": "b32c438614d9c6aeaeeb8bec835bcce803ef5e6f4c82a94b02690b34416a4085",
+    "sha256": "7d55ad2b108e73915e85bf813d706f980d86f0517b783207621445382bc5336e",
     "input_format": "tei"
   },
   "metadata": {
@@ -446,7 +446,7 @@
       "version": "0.5.2.3",
       "build_sha": null
     },
-    "completed_at": "2026-12-08T15:54:00Z",
+    "completed_at": "2026-12-08T16:39:00Z",
     "ocr": null,
     "llm": null,
     "warnings": [

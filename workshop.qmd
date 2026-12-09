@@ -4,9 +4,14 @@ format: html
 editor: visual
 ---
 
-## Example 1
+### Workshop QR Code
 
-### Install and load Metacheck package
+```{r}
+
+knitr::include_graphics("images/qr_workshop.png")
+```
+
+### Install and Load Metacheck R Package
 
 ```{r}
 # install.packages("metacheck", repos = c("https://scienceverse.r-universe.dev", "https://cloud.r-project.org"))
@@ -14,33 +19,47 @@ editor: visual
 library(metacheck)
 ```
 
-### Download a Github repository
+## Example 1
+
+### Download a Github Repository
+
+We will download a Github repository containing a fictitious paper that we will use as an example.
 
 ```{r}
-# Doanload the repository
-# download.file("https://github.com/Lakens/stroop_effect_paper_bad/archive/refs/heads/main.zip", destfile = "bad_repo.zip", mode = "wb", quiet = TRUE)
+# Link to repository
+link <- "https://github.com/Lakens/stroop_effect_paper_bad/archive/refs/heads/main.zip"
+
+# Donwload the repo
+download.file(
+  link, 
+  destfile = "example_1/bad_repo.zip", 
+  mode = "wb", 
+  quiet = TRUE
+  )
 
 # Unzip file
-# unzip("bad_repo.zip")
+unzip("example_1/bad_repo.zip", exdir = "example_1/unzipped")
 ```
 
-### Read in the manuscript
+### Read in the Manuscript
 
 To read a PDF, it first needs to be converted into a machine-readable format. The code below converts `analysis.pdf` to JSON (`analysis.json`) and XML formats (`analysis.xml`), which can be then read in.
 
 ```{r}
-convert(file_path = "stroop_effect_paper_bad-main/analysis.pdf")
+example_1 <- file.path("example_1", "unzipped", "stroop_effect_paper_bad-main", "analysis.pdf")
+
+convert(file_path = example_1, save_path = "example_1")
 ```
 
 To read in:
 
 ```{r}
-paper <- read("analysis.xml")
+paper <- read("example_1/analysis.json")
 ```
 
 Use the most precise source file available. For published articles, that is the publisher’s XML. For your own manuscript, use the JATS file if you write in Quarto, or the Word document otherwise. Only convert a PDF when none of these formats is available 
 
-### Metacheck modules
+### Metacheck Modules
 
 #### `stat_effect_size`
 
@@ -93,6 +112,10 @@ res_repo
 ```
 
 ```{r}
+res_repo$table
+```
+
+```{r}
 res_repo$traffic_light
 ```
 
@@ -125,7 +148,7 @@ The `codebook_check` module looks at the data columns a paper shares (using `d
 ```{r}
 # Creates a codebook
 
-# writeLines(c("variable, description", "rt, reaction time in milliseconds", "cond, condition: 0 = control, 1 = treatment"), file.path("stroop_effect_paper_bad-main", "codebook.csv"))
+# writeLines(c("variable, description", "rt, reaction time in milliseconds", "cond, condition: 0 = control, 1 = treatment"), file.path("example_1", "stroop_effect_paper_bad-main", "codebook.csv"))
 ```
 
 ```{r}
@@ -153,7 +176,9 @@ Download an XML manuscript from PLOS ONE:
 ```{r}
 plos_file <-  file.path("example_2", "study_2.xml")
 
-download.file("https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359858&type=manuscript", plos_file, mode = "wb", quiet = TRUE)
+plos_link <- "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359858&type=manuscript"
+
+download.file(plos_link, plos_file, mode = "wb", quiet = TRUE)
 ```
 
 Read in the manuscript:
@@ -180,7 +205,7 @@ plos_data <- module_run(plos, "data_check")
 plos_data
 ```
 
-### Example 3
+## Example 3
 
 We can also process multiple manuscripts at once for meta-scientific purposes.
 
@@ -200,6 +225,7 @@ preprints_open_practices
 ```
 
 ```{r}
+# install.packages("tidyverse")
 library("tidyverse")
 
 preprints_open_practices$table |> 
@@ -211,3 +237,17 @@ preprints_open_practices$table |>
 preprints_repo <- module_run(preprints, "repo_check")
 preprints_repo
 ```
+
+## Example 4
+
+Metacheck can also be accessed through a SURF-hosted server, so there is no need to install or use R. Click [here](https://metacheckserve.metacheck.src.surf-hosted.nl) to access the website or scan the QR code below.
+
+```{r}
+knitr::include_graphics("images/qr_surf.png")
+```
+
+There are two options:
+
+For "Run Metacheck on a paper", go to `4tu/example_1/unzipped/stroop_effect_bad_paper/` and select one of the formats available (e.g., `analysis.pdf`).
+
+For "Run Metacheck on a Repository", drop a folder or a zip file (e.g., `4tu/example_1/bad_repo.zip`) with the data and code, or paste a link to an online repository (e.g., <https://github.com/Lakens/stroop_effect_paper_bad>).
